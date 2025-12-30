@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="assets/images/fav.svg">
+    <title>AutoVault - Car Dealer
+        HTML Template</title>
+    <meta name="description" content="Your trusted source for expert healthcare services and car information. Providing personalized care, advanced treatments, and reliable car dealing to help you achieve better health.">
+    <link rel="stylesheet" href="assets/css/plugins/plugins.css">
+    <link rel="stylesheet" href="assets/css/plugins/magnifying-popup.css">
+    <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/fonts/rt-icon.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <div class="loader-wrapper">
+        <div class="loader">
+        </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <div class="search-input-area">
+        <div class="container">
+            <div class="search-input-inner">
+                <div class="input-div">
+                    <input class="search-input autocomplete" type="text" placeholder="Search by keyword or #">
+                    <button><i class="far fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+        <div id="close" class="search-close-icon"><i class="far fa-times"></i></div>
+    </div>
+    <div id="anywhere-home">
+    </div>
+    <!-- progress area start -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg>
+    </div>
+    <!-- progress area end -->
+    <div class="rts-wrapper">
+        <div class="rts-wrapper-inner">
+            <!-- header area start -->
+            <!-- header area start -->
+            <header class="header-one header--sticky">
+                <div class="container-2">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="header-wrapper-1">
+                                <div class="logo-area-start">
+                                    <a href="index.html" class="logo">
+                                        <img src="assets/images/logo/logo.svg" alt="logo_area">
+                                    </a>
+                                </div>
+                                <div class="header-right d-block">
+                                    <div class="top">
+                                        <div class="left d-flex align-items-center">
+                                            <div class="map-area">
+                                                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                                    <g>
+                                                        <path d="m22.56 30a5.16 5.16 0 0 1 -2-.41 34.53 34.53 0 0 1 -18.16-18.17 5 5 0 0 1 1.06-5.51l3-3a3 3 0 0 1 4.24 0l3.53 3.53a3 3 0 0 1 0 4.24l-1.63 1.65a12.54 12.54 0 0 0 7.07 7.07l1.68-1.67a3 3 0 0 1 4.24 0l3.53 3.53a3 3 0 0 1 0 4.24l-3 3a5 5 0 0 1 -3.56 1.5zm-13.94-26a1 1 0 0 0 -.71.29l-3 3a3 3 0 0 0 -.64 3.31 32.47 32.47 0 0 0 17.1 17.16 3 3 0 0 0 3.31-.64l3-3a1 1 0 0 0 0-1.42l-3.54-3.53a1 1 0 0 0 -1.41 0l-2.12 2.12a1 1 0 0 1 -1 .24 14.42 14.42 0 0 1 -9.12-9.12 1 1 0 0 1 .24-1l2.12-2.12a1 1 0 0 0 .29-.71 1 1 0 0 0 -.29-.7l-3.52-3.59a1 1 0 0 0 -.71-.29z" />
+                                                    </g>
+                                                </svg>
+                                                <a href="call-to:12505550199">+12505550199</a>
+                                            </div>
+                                            <div class="map-area">
+                                                <svg viewBox="0 0 34 34" xmlns="http://www.w3.org/2000/svg">
+                                                    <g>
+                                                        <path d="m29 7h-24a2 2 0 0 0 -2 2v16a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-16a2 2 0 0 0 -2-2zm-12 10.758-11.893-8.758h23.786zm-4.54-.86-7.46 7.668v-13.161zm1.626 1.2 1.728 1.273a1.988 1.988 0 0 0 2.372 0l1.729-1.271 6.717 6.9h-19.264zm7.454-1.2 7.46-5.493v13.163z" />
+                                                    </g>
+                                                </svg>
+                                                <a href="mail-to:Autovault@gmail.com">Autovault@gmail.com</a>
+                                            </div>
+                                            <div class="map-area">
+                                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <g clip-path="url(#clip0_1791_1046)">
+                                                        <path d="M8 4C7.47258 4 6.95701 4.1564 6.51848 4.44941C6.07995 4.74243 5.73815 5.15891 5.53632 5.64618C5.33449 6.13345 5.28168 6.66963 5.38457 7.18691C5.48747 7.70419 5.74144 8.17935 6.11438 8.55229C6.48732 8.92523 6.96248 9.1792 7.47976 9.28209C7.99704 9.38499 8.53322 9.33218 9.02049 9.13035C9.50776 8.92851 9.92424 8.58672 10.2173 8.14819C10.5103 7.70966 10.6667 7.19408 10.6667 6.66667C10.6667 5.95942 10.3857 5.28115 9.88562 4.78105C9.38552 4.28095 8.70724 4 8 4ZM8 8C7.73629 8 7.47851 7.9218 7.25924 7.77529C7.03997 7.62878 6.86908 7.42055 6.76816 7.17691C6.66724 6.93328 6.64084 6.66519 6.69229 6.40655C6.74373 6.14791 6.87072 5.91033 7.05719 5.72386C7.24366 5.53739 7.48124 5.4104 7.73988 5.35895C7.99852 5.30751 8.26661 5.33391 8.51025 5.43483C8.75388 5.53574 8.96212 5.70664 9.10863 5.92591C9.25514 6.14517 9.33333 6.40296 9.33333 6.66667C9.33333 7.02029 9.19286 7.35943 8.94281 7.60948C8.69276 7.85952 8.35362 8 8 8Z" fill="white" />
+                                                        <path d="M8 15.9999C7.43863 16.0027 6.88474 15.8711 6.38471 15.6159C5.88468 15.3607 5.45306 14.9895 5.126 14.5332C2.58533 11.0285 1.29667 8.39387 1.29667 6.70187C1.29667 4.92403 2.00291 3.21901 3.26003 1.9619C4.51715 0.704777 6.22217 -0.00146484 8 -0.00146484C9.77784 -0.00146484 11.4829 0.704777 12.74 1.9619C13.9971 3.21901 14.7033 4.92403 14.7033 6.70187C14.7033 8.39387 13.4147 11.0285 10.874 14.5332C10.5469 14.9895 10.1153 15.3607 9.61529 15.6159C9.11526 15.8711 8.56137 16.0027 8 15.9999ZM8 1.45387C6.60828 1.45546 5.27401 2.00902 4.28992 2.99312C3.30582 3.97721 2.75226 5.31148 2.75067 6.7032C2.75067 8.0432 4.01267 10.5212 6.30333 13.6805C6.4978 13.9484 6.75291 14.1664 7.04781 14.3167C7.34271 14.467 7.669 14.5454 8 14.5454C8.331 14.5454 8.6573 14.467 8.95219 14.3167C9.24709 14.1664 9.5022 13.9484 9.69667 13.6805C11.9873 10.5212 13.2493 8.0432 13.2493 6.7032C13.2477 5.31148 12.6942 3.97721 11.7101 2.99312C10.726 2.00902 9.39172 1.45546 8 1.45387Z" fill="white" />
+                                                    </g>
+                                                    <defs>
+                                                        <clipPath id="clip0_1791_1046">
+                                                            <rect width="16" height="16" fill="white" />
+                                                        </clipPath>
+                                                    </defs>
+                                                </svg>
+                                                <a href="index.html#">280 Augusta Avenue, M5T 2L9 Toronto, Canada</a>
+                                            </div>
+                                        </div>
+                                        <div class="right">
+                                            <div class="social-area-transparent">
+                                                <ul class="d-flex align-items-center">
+                                                    <li><a href="index.html#"><img src="assets/images/icon/x.svg" alt=""></a></li>
+                                                    <li><a href="index.html#"><img src="assets/images/icon/in.svg" alt=""></a></li>
+                                                    <li><a href="index.html#"><img src="assets/images/icon/f.svg" alt=""></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bottom d-flex align-items-center justify-content-between">
+                                        <div class="nav-area">
+                                            <ul class="">
+                                                <li class="has-dropdown main-nav">
+                                                    <a class="main-menu" href="javascript:void(0)">Home</a>
+                                                    <ul class="submenu parent-nav">
+                                                        <li><a href="index.html">Dealer One</a></li>
+                                                        <li><a href="index-two.html">Dealer Two</a></li>
+                                                        <li><a href="index-three.html">Dealer Three</a></li>
+                                                        <li><a href="index-four.html">Shop Demo</a></li>
+                                                        <li><a href="index-seven.html">Dealer Slider</a></li>
+                                                        <li><a href="index-eight.html">Dealer Video</a></li>
+                                                        <li><a href="index-five.html">Wash Demo</a></li>
+                                                        <li><a href="index-six.html">Repair Demo</a></li>
+                                                    </ul>
+                                                </li>
+
+                                                <li class="main-nav">
+                                                    <a class="main-menu" href="about.html">About Us</a>
+                                                </li>
+                                                <li class="main-nav has-dropdown">
+                                                    <a class="main-menu" href="javascript:void(0)">Listing</a>
+                                                    <ul class="submenu parent-nav">
+                                                        <li><a href="portfolio.html">Cars One</a></li>
+                                                        <li><a href="portfolio-2.html">Cars Two</a></li>
+                                                        <li><a href="portfolio-3.html">Cars Three</a></li>
+                                                        <li><a href="portfolio-details.html">Car Single</a></li>
+                                                        <li><a href="portfolio-details-2.html">Car Single Two</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="main-nav has-dropdown">
+                                                    <a class="main-menu" href="javascript:void(0)">Page</a>
+                                                    <ul class="submenu mega-menu parent-nav">
+                                                        <li><a href="service.html">Service</a></li>
+                                                        <li><a href="blog.html">Blog</a></li>
+                                                        <li><a href="pricing.html">Pricing</a></li>
+                                                        <li><a href="blog-2.html">Blog Two</a></li>
+                                                        <li><a href="faq.html">FAQ</a></li>
+                                                        <li><a href="blog-details.html">Blog Single</a></li>
+                                                        <li><a href="sold-car.html">Sold Car</a></li>
+                                                        <li><a href="team.html">Team</a></li>
+                                                        <li><a href="calculator.html">Calculator</a></li>
+                                                        <li><a href="car-dealer.html">Car Dealer</a></li>
+                                                        <li><a href="account.html">Account</a></li>
+                                                        <li><a href="car-dealer-details.html">Dealer Single</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="main-nav has-dropdown">
+                                                    <a class="main-menu" href="javascript:void(0)">Shop</a>
+                                                    <ul class="submenu parent-nav">
+                                                        <li><a href="shop.html">Shop</a></li>
+                                                        <li><a href="shop-2.html">Shop Two</a></li>
+                                                        <li><a href="shop-3.html">Shop Three</a></li>
+                                                        <li><a href="cart.html">Cart</a></li>
+                                                        <li><a href="checkout.html">Checkout</a></li>
+                                                        <li><a href="shop-details.html">Shop Single</a></li>
+                                                    </ul>
+                                                </li>
+                                                <li class="main-nav"><a class="main-menu" href="contact.html">Contact</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="bottom-right">
+                                            <div class="button-area">
+                                                <a href="account.html" class="rts-btn btn-border radius-big icon">
+                                                    Sign In
+                                                    <svg width="14" height="14" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M8.61999 10.96H5.49999C5.28445 10.96 5.10999 10.7856 5.10999 10.57C5.10999 10.3545 5.28445 10.18 5.49999 10.18H8.61999C9.26518 10.18 9.78999 9.65523 9.78999 9.01004V1.99004C9.78999 1.34485 9.26518 0.820039 8.61999 0.820039H5.49999C5.28445 0.820039 5.10999 0.645579 5.10999 0.430039C5.10999 0.214499 5.28445 0.0400391 5.49999 0.0400391H8.61999C9.69522 0.0400391 10.57 0.914809 10.57 1.99004V9.01004C10.57 10.0853 9.69522 10.96 8.61999 10.96ZM7.33572 5.22431L5.38572 3.27431C5.23336 3.12195 4.98662 3.12195 4.83426 3.27431C4.6819 3.42667 4.6819 3.67341 4.83426 3.82577L6.11853 5.11004H0.819993C0.604453 5.11004 0.429993 5.2845 0.429993 5.50004C0.429993 5.71558 0.604453 5.89004 0.819993 5.89004H6.11853L4.83426 7.17431C4.6819 7.32667 4.6819 7.57341 4.83426 7.72577C4.91044 7.80195 5.01015 7.84004 5.10999 7.84004C5.20983 7.84004 5.30954 7.80195 5.38572 7.72577L7.33572 5.77577C7.48808 5.62341 7.48808 5.37667 7.33572 5.22431Z" fill="#FF3600" />
+                                                    </svg>
+                                                </a>
+                                                <a href="index.html#" class="rts-btn btn-primary radius-big icon">
+                                                    Add Car
+                                                    <svg width="19" height="14" viewBox="0 0 19 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M13.1528 6.00811L15.1813 5.18842C15.3309 5.10019 15.4978 5.04519 15.6706 5.02715C15.8434 5.00911 16.018 5.02844 16.1827 5.08385C16.3473 5.13926 16.4981 5.22943 16.6249 5.34826C16.7516 5.46709 16.8513 5.61179 16.9172 5.77255C16.9502 5.8559 17.0149 5.92278 17.0971 5.95859C17.1793 5.9944 17.2723 5.99621 17.3558 5.96363C17.4394 5.93106 17.5066 5.86674 17.5429 5.78474C17.5791 5.70274 17.5815 5.60972 17.5494 5.52601C17.3736 5.0788 17.0318 4.71681 16.5954 4.51566C16.159 4.31452 15.6617 4.28978 15.2075 4.44661L13.9709 1.86671C13.7783 1.50841 13.4892 1.21119 13.1364 1.00872C12.7836 0.806256 12.3811 0.706623 11.9746 0.72111H5.69838C5.29189 0.706618 4.88947 0.806252 4.5367 1.00872C4.18393 1.2112 3.89492 1.50842 3.70239 1.86671L2.46493 4.44766C2.18546 4.35271 1.88745 4.32546 1.5954 4.36816C1.30335 4.41085 1.02561 4.52228 0.785021 4.69326C0.544436 4.86424 0.347882 5.0899 0.211526 5.35167C0.0751708 5.61344 0.00291053 5.90384 0.00068986 6.19899C0.00224379 6.41916 -0.00051108 7.49933 0.000669637 7.74197V10.4673C0.000691269 10.6313 0.0634892 10.7891 0.176179 10.9083C0.288869 11.0275 0.442906 11.0991 0.606686 11.1083V12.2894C0.606965 12.5403 0.706713 12.7807 0.884052 12.9581C1.06139 13.1355 1.30184 13.2353 1.55266 13.2356H2.76668C3.01755 13.2353 3.25807 13.1356 3.43548 12.9582C3.61289 12.7808 3.71269 12.5403 3.71298 12.2894V11.1119H11.1124C11.2012 11.1101 11.2858 11.0735 11.3479 11.0101C11.41 10.9466 11.4448 10.8614 11.4448 10.7726C11.4448 10.6838 11.41 10.5985 11.3479 10.5351C11.2858 10.4717 11.2012 10.4351 11.1124 10.4333H5.53436C5.51034 10.2485 5.59193 10.0507 5.80241 10.0499H11.0104C11.0992 10.0481 11.1837 10.0116 11.2458 9.94815C11.308 9.88472 11.3428 9.79946 11.3428 9.71066C11.3428 9.62186 11.308 9.5366 11.2458 9.47317C11.1837 9.40974 11.0992 9.37319 11.0104 9.37137H5.80241C5.66848 9.37269 5.5363 9.40198 5.41435 9.45736C5.2924 9.51274 5.18337 9.59299 5.09424 9.69297C5.00511 9.79295 4.93786 9.91045 4.8968 10.0379C4.85573 10.1654 4.84176 10.3001 4.85577 10.4333C3.81305 10.4355 1.73428 10.4317 0.679253 10.4333V8.07632H2.76669C2.83334 8.07534 2.89825 8.05486 2.9534 8.01741C3.00855 7.97997 3.05153 7.9272 3.07704 7.86561C3.10255 7.80402 3.10947 7.73631 3.09694 7.67083C3.08442 7.60536 3.053 7.54499 3.00656 7.49716C2.49017 7.01359 1.85698 6.12142 1.05003 6.18392L0.681024 6.1839C0.684878 6.00118 0.730963 5.82183 0.81567 5.65989C0.900378 5.49794 1.02141 5.3578 1.1693 5.25042C1.31718 5.14304 1.48791 5.07134 1.66813 5.04092C1.84834 5.01051 2.03314 5.02221 2.20808 5.07511C3.0697 5.37141 4.8627 6.31875 5.78551 6.25667L11.8894 6.25664C12.3228 6.25738 12.752 6.17294 13.1528 6.00811ZM1.28528 11.1119H3.03442V12.2894C3.03435 12.3604 3.00612 12.4285 2.95592 12.4786C2.90573 12.5288 2.83767 12.557 2.7667 12.557H1.55267C1.48175 12.5569 1.41377 12.5287 1.36364 12.4785C1.31351 12.4284 1.28533 12.3604 1.28528 12.2894V11.1119ZM1.66864 7.11859L1.94763 7.39774H0.679263V6.86246C1.01671 6.8517 1.42423 6.84327 1.66864 7.11859ZM4.7756 5.37889L3.09538 4.70172L4.31438 2.15979C4.45333 1.91849 4.65589 1.72 4.89995 1.58596C5.14401 1.45192 5.4202 1.3875 5.69838 1.39971H11.9746C12.2529 1.38757 12.5291 1.45205 12.7733 1.5861C13.0174 1.72016 13.2201 1.91865 13.3592 2.15996L14.5773 4.70114L12.897 5.37974C12.5774 5.51116 12.235 5.57854 11.8894 5.57805H5.78552C5.43902 5.57912 5.09575 5.51143 4.7756 5.37889Z" fill="white" />
+                                                        <path d="M6.80079 7.39746C6.71201 7.39928 6.62748 7.43583 6.56533 7.49926C6.50319 7.56269 6.46838 7.64795 6.46838 7.73675C6.46838 7.82555 6.50319 7.91081 6.56533 7.97424C6.62748 8.03767 6.71201 8.07421 6.80079 8.07603H10.8723C10.9611 8.07421 11.0456 8.03767 11.1077 7.97424C11.1699 7.91081 11.2047 7.82555 11.2047 7.73675C11.2047 7.64795 11.1699 7.56269 11.1077 7.49926C11.0456 7.43583 10.9611 7.39928 10.8723 7.39746H6.80079Z" fill="white" />
+                                                        <path d="M17.0355 9.4717H15.8526V8.28899C15.8526 8.19901 15.8169 8.11271 15.7532 8.04908C15.6896 7.98545 15.6033 7.94971 15.5133 7.94971C15.4233 7.94971 15.337 7.98545 15.2734 8.04908C15.2098 8.11271 15.174 8.19901 15.174 8.28899V9.4717H13.9911C13.9012 9.4717 13.8149 9.50745 13.7512 9.57108C13.6876 9.63471 13.6519 9.72101 13.6519 9.81099C13.6519 9.90098 13.6876 9.98727 13.7512 10.0509C13.8149 10.1145 13.9012 10.1503 13.9911 10.1503H15.174V11.3332C15.174 11.4231 15.2098 11.5094 15.2734 11.5731C15.337 11.6367 15.4233 11.6724 15.5133 11.6724C15.6033 11.6724 15.6896 11.6367 15.7532 11.5731C15.8168 11.5094 15.8526 11.4231 15.8526 11.3332V10.1503H17.0355C17.1243 10.1486 17.2089 10.112 17.2712 10.0486C17.3334 9.98516 17.3682 9.89985 17.3682 9.811C17.3682 9.72214 17.3334 9.63683 17.2712 9.57339C17.2089 9.50994 17.1243 9.47344 17.0355 9.4717Z" fill="white" />
+                                                        <path d="M15.5133 6.32373C14.5889 6.32478 13.7027 6.69244 13.0491 7.34605C12.3954 7.99967 12.0277 8.88587 12.0266 9.81024C12.2182 14.4358 18.8091 14.4344 19 9.8102C18.9989 8.88583 18.6312 7.99965 17.9775 7.34604C17.3239 6.69243 16.4377 6.32478 15.5133 6.32373ZM15.5133 12.6183C14.7688 12.6175 14.0551 12.3213 13.5286 11.7949C13.0022 11.2685 12.7061 10.5547 12.7052 9.81024C12.8463 6.09026 18.1808 6.09128 18.3214 9.81026C18.3205 10.5547 18.0244 11.2685 17.498 11.7949C16.9715 12.3214 16.2578 12.6175 15.5133 12.6183Z" fill="white" />
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                            <div class="menu-btn" id="menu-btn">
+                                                <svg width="55" height="55" viewBox="0 0 55 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <rect width="55" height="55" rx="15" fill="#FF3600" />
+                                                    <rect x="18" y="33" width="10" height="2" fill="#ffffff" />
+                                                    <rect x="18" y="26" width="20" height="2" fill="#ffffff" />
+                                                    <rect x="18" y="19" width="10" height="2" fill="#ffffff" />
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <!-- header area end -->
+
+            <!-- header area end -->
+            <!-- Banner area start -->
+            <section class="rts-banner-area bg_image_one jarallax">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="banner-area-one bg_image">
+                                <div class="banner-content-area">
+                                    <div class="pre-title wow fadeInUp" data-wow-delay=".2s" data-wow-duration="1s">
+                                        <span>Shop With Confidence – Quality Vehicles</span>
+                                    </div>
+                                    <h1 class="title wow fadeInUp" data-wow-delay=".4s" data-wow-duration="1s">Discover
+                                        Our Best Deals On
+                                        New And Used <span>Cars</span></h1>
+                                    <div class="select-area-down wow fadeInUp" data-wow-delay=".8s" data-wow-duration="1s">
+                                        <form action="index.html#" method="get" accept-charset="utf-8">
+                                            <select name="my_select" class="mySelect">
+                                                <option value="2" selected>Car Make</option>
+                                                <option value="10">Mazda</option>
+                                                <option value="1">Citroen</option>
+                                                <option value="13">Honda</option>
+                                                <option value="14">Mitsubishi</option>
+                                                <option value="15">Peugeot</option>
+                                            </select>
+                                        </form>
+                                        <form class="select-2" action="index.html#" method="get" accept-charset="utf-8">
+                                            <select name="my_select2" class="my_select2">
+                                                <option value="2" selected>Car Model</option>
+                                                <option value="10">155</option>
+                                                <option value="1">151</option>
+                                                <option value="13">150</option>
+                                                <option value="14">152</option>
+                                                <option value="15">156</option>
+                                            </select>
+                                        </form>
+                                        <form class="select-2" action="index.html#" method="get" accept-charset="utf-8">
+                                            <select name="my_select2" class="my_select2">
+                                                <option value="2" selected>Price</option>
+                                                <option value="10">22,000$</option>
+                                                <option value="1">27,000$</option>
+                                                <option value="13">30,000$</option>
+                                                <option value="14">32,000$</option>
+                                                <option value="15">38,000$</option>
+                                            </select>
+                                        </form>
+                                        <button type="submit" class="rts-btn radius-big icon btn-primary">
+                                            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M10.69 10.69L13 13M12.3333 6.68575C12.3333 9.826 9.796 12.3715 6.667 12.3715C3.53725 12.3715 1 9.826 1 6.6865C1 3.54475 3.53725 1 6.66625 1C9.796 1 12.3333 3.5455 12.3333 6.68575Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                            Search
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Banner area end -->
+
+            <!-- Category Area Start -->
+            <section class="rts-category-area rts-section-gap">
+                <div class="container">
+                    <div class="section-title-area">
+                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">Car Category</p>
+                        <h2 class="section-title wow move-right">Browse By <span>Car</span> Type</h2>
+                    </div>
+                    <div class="section-inner wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1s">
+                        <div class="swiper category-slider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/01.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Hatchback</a></h6>
+                                        <p class="desc">30+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/02.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Minivans</a></h6>
+                                        <p class="desc">20+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/03.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Luxury Cars</a></h6>
+                                        <p class="desc">15+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/04.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Sedans</a></h6>
+                                        <p class="desc">25+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/05.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Convertible</a></h6>
+                                        <p class="desc">55+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/06.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Sports Car</a></h6>
+                                        <p class="desc">35+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/05.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Convertible</a></h6>
+                                        <p class="desc">55+ Car</p>
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="category-wrapper">
+                                        <div class="icon">
+                                            <img src="assets/images/category/06.svg" alt="">
+                                        </div>
+                                        <h6 class="title"><a href="index.html#">Sports Car</a></h6>
+                                        <p class="desc">35+ Car</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-shape-area">
+                    <img src="assets/images/category/shape/shape-01.svg" alt="">
+                    <img src="assets/images/category/shape/shape-02.svg" alt="">
+                </div>
+            </section>
+            <!-- Category Area End -->
+
+            <!-- Portfolio Area Start -->
+            <section class="rts-portfolio-area rts-section-gap">
+                <div class="section-title-area2">
+                    <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">Select Car</p>
+                    <h2 class="section-title wow move-right">Our Amazing <span>Car</span></h2>
+                </div>
+                <div class="tab-area">
+                    <ul class="nav nav-tabs" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="new-cars-tab" data-bs-toggle="tab" data-bs-target="#new-cars" type="button" role="tab" aria-controls="new-cars" aria-selected="true">New Cars</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="used-tab" data-bs-toggle="tab" data-bs-target="#used" type="button" role="tab" aria-controls="used" aria-selected="false">Used Cars</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="trending-tab" data-bs-toggle="tab" data-bs-target="#trending" type="button" role="tab" aria-controls="trending" aria-selected="false">Trending
+                                Cars</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="stocks-tab" data-bs-toggle="tab" data-bs-target="#stocks" type="button" role="tab" aria-controls="stocks" aria-selected="false">In Stocks</button>
+                        </li>
+                    </ul>
+                </div>
+                <div class="section-inner mt--80 wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1s">
+                    <div class=" tab-content" id="myTabContent">
+                        <div class="tab-pane fade show active" id="new-cars" role="tabpanel" aria-labelledby="new-cars-tab">
+                            <div class="slider-area">
+                                <div class="swiper projectSlider">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html">
+                                                        <img src="assets/images/portfolio/01.webp" alt="">
+                                                    </a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-pagination-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="used" role="tabpanel" aria-labelledby="used-tab">
+                            <div class="slider-area">
+                                <div class="swiper projectSlider">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-pagination-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="trending" role="tabpanel" aria-labelledby="trending-tab">
+                            <div class="slider-area">
+                                <div class="swiper projectSlider">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                            4 Person
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                            4 Person
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-pagination-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="stocks" role="tabpanel" aria-labelledby="stocks-tab">
+                            <div class="slider-area">
+                                <div class="swiper projectSlider">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                            4 Person
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/01.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,000$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Thunderbolt Car</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            100 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/02.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,300$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volvo. 1927</a></h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            105 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                            4 Person
+                                                        </li>
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="project-wrapper">
+                                                <div class="image-area">
+                                                    <a href="portfolio-details.html"><img src="assets/images/portfolio/03.webp" alt=""></a>
+                                                </div>
+                                                <span class="price">14,500$</span>
+                                                <div class="content-area">
+                                                    <h5 class="title"><a href="portfolio-details.html">Volkswagen. 1938</a>
+                                                    </h5>
+                                                    <ul class="feature-area">
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                            110 Miles
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/02.svg" alt="">
+                                                            Petrol
+                                                        </li>
+                                                        <li>
+                                                            <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                            Autometic
+                                                        </li>
+
+                                                    </ul>
+                                                    <a href="portfolio-details.html" class="rts-btn btn-primary radius-big">View
+                                                        Details</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-pagination-2"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Portfolio Area End -->
+
+            <!-- About Area Start -->
+            <section class="rts-about-area rts-section-gapBottom">
+                <div class="container">
+                    <div class="section-inner">
+                        <div class="row align-items-center">
+                            <div class="col-lg-5">
+                                <div class="about-image-area">
+                                    <div class="image-main">
+                                        <img class="wow scaleIn" data-wow-delay=".5s" data-wow-duration="1.5s" src="assets/images/about/03.webp" width="371" alt="">
+                                        <div class="counter-area">
+                                            <div class="inner wow zoomIn" data-wow-delay=".9s" data-wow-duration="1s">
+                                                <h2 class="title"><span class="counter">1000</span><span>+</span></h2>
+                                                <p class="desc">Car Sold Already</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <img src="assets/images/about/01.webp" alt="" width="223" class="floating-img-01 wow scaleIn" data-wow-delay=".5s" data-wow-duration="1.5s">
+                                    <img src="assets/images/about/02.webp" alt="" width="266" class="floating-img-02 wow scaleIn" data-wow-delay=".5s" data-wow-duration="1.5s">
+                                </div>
+                            </div>
+                            <div class="col-lg-7">
+                                <div class="about-content-area">
+                                    <div class="section-title-area">
+                                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">About
+                                            Us</p>
+                                        <h2 class="section-title wow move-right">Driven by Excellence: Your Trusted Partner
+                                            for Premium
+                                            <span>Vehicles</span>
+                                        </h2>
+                                    </div>
+                                    <p class="desc">Welcome to Autovault where innovation drives every journey. Discover a
+                                        range
+                                        of designed to elevate your driving experience.</p>
+                                    <a href="about.html" class="rts-btn btn-primary radius-big">Learn More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- About Area End -->
+
+            <!-- Video Area Start -->
+            <div class="rts-video-area bg-video-five bg_image jarallax">
+
+                <video muted loop id="myVideo">
+                    <source src="assets/images/portfolio/video-01.webm">
+                </video>
+                <div class="content">
+                    <button id="myBtn"></button>
+                </div>
+            </div>
+            <!-- Video Area End -->
+
+            <!-- Brand Area Start -->
+            <section class="rts-brand-area rts-section-gap">
+                <div class="container">
+                    <div class="section-title-area2">
+                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration="1s">Car Brand</p>
+                        <h2 class="section-title wow move-right">Our Premium <span>Brands</span></h2>
+                    </div>
+                    <div class="section-inner mt--80">
+                        <ul>
+                            <li class="wow fadeInUp" data-wow-delay=".2s" data-wow-duration="1s"><img src="assets/images/brand/01-w.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay=".4s" data-wow-duration="1s"><img src="assets/images/brand/02.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay=".6s" data-wow-duration="1s"><img src="assets/images/brand/03.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay=".8s" data-wow-duration="1s"><img src="assets/images/brand/04.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay="1s" data-wow-duration="1s"><img src="assets/images/brand/05.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay="1.2s" data-wow-duration="1s"><img src="assets/images/brand/06.svg" alt=""></li>
+                            <li class="wow fadeInUp" data-wow-delay="1.4s" data-wow-duration="1s"><img src="assets/images/brand/07.svg" alt=""></li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+            <!-- Brand Area End -->
+
+            <!-- Why Choose Us Area End -->
+            <section class="rts-why-choose-us">
+                <div class="right-image jarallax jara-mask-1">
+                    <img src="assets/images/about/why-choose-bg.webp" width="886" class="jarallax-img" alt="">
+                </div>
+                <div class="container">
+                    <div class="section-inner">
+                        <div class="row justify-content-end">
+                            <div class="col-lg-6">
+                                <div class="content-area">
+                                    <div class="section-title-area">
+                                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">Why
+                                            Choose Us</p>
+                                        <h2 class="section-title cw wow move-right">Why Choose
+                                            <span>Us</span>
+                                        </h2>
+                                    </div>
+                                    <ul class="why-choose-feature-list mt--60">
+                                        <li class="wow fadeInUp" data-wow-delay=".2s" data-wow-duration="1s">
+                                            <div class="icon"><img src="assets/images/why-choose/icon-01.svg" alt=""></div>
+                                            <div class="content">
+                                                <h6 class="title cw">Competitive Pricing</h6>
+                                                <p class="desc">Whether you're looking for a brand-new model or a certified
+                                                    pre-owned vehicle, we have a diverse.</p>
+                                            </div>
+                                        </li>
+                                        <li class="wow fadeInUp" data-wow-delay=".4s" data-wow-duration="1s">
+                                            <div class="icon"><img src="assets/images/why-choose/icon-02.svg" alt=""></div>
+                                            <div class="content">
+                                                <h6 class="title cw">24 Hour Support</h6>
+                                                <p class="desc">Whether you're looking for a brand-new model or a certified
+                                                    pre-owned vehicle, we have a diverse.</p>
+                                            </div>
+                                        </li>
+                                        <li class="wow fadeInUp" data-wow-delay=".6s" data-wow-duration="1s">
+                                            <div class="icon"><img src="assets/images/why-choose/icon-03.svg" alt=""></div>
+                                            <div class="content">
+                                                <h6 class="title cw">GPS on Every Vehicle</h6>
+                                                <p class="desc">Whether you're looking for a brand-new model or a certified
+                                                    pre-owned vehicle, we have a diverse.</p>
+                                            </div>
+                                        </li>
+                                        <li class="wow fadeInUp" data-wow-delay=".8s" data-wow-duration="1s">
+                                            <div class="icon"><img src="assets/images/why-choose/icon-04.svg" alt=""></div>
+                                            <div class="content">
+                                                <h6 class="title cw">Expert Maintenance</h6>
+                                                <p class="desc">Whether you're looking for a brand-new model or a certified
+                                                    pre-owned vehicle, we have a diverse.</p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Why Choose Us Area End -->
+
+            <!-- Feature Area Start -->
+            <section class="rts-feature-area rts-section-gap">
+                <div class="container">
+                    <div class="section-title-area2">
+                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">Featured Car</p>
+                        <h2 class="section-title wow move-right">Our Featured <span>Car</span></h2>
+                    </div>
+                    <div class="slider-area mt--80 wow fadeInUp" data-wow-delay=".3s" data-wow-duration="1s">
+                        <div class="swiper featureSlider">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="feature-wrapper">
+                                        <div class="image-area">
+                                            <img src="assets/images/feature/slider-01.webp" width="961" alt="">
+                                        </div>
+                                        <div class="content-area">
+                                            <span class="dot"></span>
+                                            <h6 class="title"><a href="portfolio-details.html">Thunderbolt Car</a></h6>
+                                            <ul class="feature-area">
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                    100 Miles
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                    Autometic
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                    5 Person
+                                                </li>
+                                            </ul>
+                                            <a href="portfolio-details.html" class="rts-btn radius-big">View
+                                                Details</a>
+                                        </div>
+                                        <img src="assets/images/feature/round-shape.svg" alt="" class="shape">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="feature-wrapper">
+                                        <div class="image-area">
+                                            <img src="assets/images/feature/slider-02.webp" width="961" alt="">
+                                        </div>
+                                        <div class="content-area">
+                                            <span class="dot"></span>
+                                            <h6 class="title"><a href="portfolio-details.html">Mazda MX-5 Miata</a></h6>
+                                            <ul class="feature-area">
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                    100 Miles
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                    Autometic
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                    5 Person
+                                                </li>
+                                            </ul>
+                                            <a href="portfolio-details.html" class="rts-btn radius-big">View
+                                                Details</a>
+                                        </div>
+                                        <img src="assets/images/feature/round-shape.svg" alt="" class="shape">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="feature-wrapper">
+                                        <div class="image-area">
+                                            <img src="assets/images/feature/slider-03.webp" width="961" alt="">
+                                        </div>
+                                        <div class="content-area">
+                                            <span class="dot"></span>
+                                            <h6 class="title"><a href="portfolio-details.html">Mercedes-Benz E-Class</a>
+                                            </h6>
+                                            <ul class="feature-area">
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                    100 Miles
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                    Autometic
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                    5 Person
+                                                </li>
+                                            </ul>
+                                            <a href="portfolio-details.html" class="rts-btn radius-big">View
+                                                Details</a>
+                                        </div>
+                                        <img src="assets/images/feature/round-shape.svg" alt="" class="shape">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="feature-wrapper">
+                                        <div class="image-area">
+                                            <img src="assets/images/feature/slider-04.webp" width="961" alt="">
+                                        </div>
+                                        <div class="content-area">
+                                            <span class="dot"></span>
+                                            <h6 class="title"><a href="portfolio-details.html">Honda Civic Hatchback</a>
+                                            </h6>
+                                            <ul class="feature-area">
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                    100 Miles
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                    Autometic
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                    5 Person
+                                                </li>
+                                            </ul>
+                                            <a href="portfolio-details.html" class="rts-btn radius-big">View
+                                                Details</a>
+                                        </div>
+                                        <img src="assets/images/feature/round-shape.svg" alt="" class="shape">
+                                    </div>
+                                </div>
+                                <div class="swiper-slide">
+                                    <div class="feature-wrapper">
+                                        <div class="image-area">
+                                            <img src="assets/images/feature/slider-05.webp" width="961" alt="">
+                                        </div>
+                                        <div class="content-area">
+                                            <span class="dot"></span>
+                                            <h6 class="title"><a href="portfolio-details.html">Hyundai Veloster</a></h6>
+                                            <ul class="feature-area">
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/01.svg" alt="">
+                                                    100 Miles
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/03.svg" alt="">
+                                                    Autometic
+                                                </li>
+                                                <li>
+                                                    <img src="assets/images/portfolio/feature-icon/04.svg" alt="">
+                                                    5 Person
+                                                </li>
+                                            </ul>
+                                            <a href="portfolio-details.html" class="rts-btn radius-big">View
+                                                Details</a>
+                                        </div>
+                                        <img src="assets/images/feature/round-shape.svg" alt="" class="shape">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="swiper-pagination-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Feature Area End -->
+
+            <!-- Testimonials Area Start -->
+            <section class="rts-testimonials-area rts-section-gap">
+                <div class="container">
+                    <div class="section-title-area">
+                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">Testimonial</p>
+                        <h2 class="section-title wow move-right">What Our <span>Client</span> Says
+                        </h2>
+                    </div>
+                    <div class="section-inner mt--80">
+                        <div class="row align-items-center justify-content-end">
+                            <div class="col-xl-5 col-lg-6 wow fadeIn" data-wow-delay=".2s" data-wow-duration="1s">
+                                <div class="left-side-image text-end">
+                                    <img src="assets/images/testimonials/02.webp" width="423" alt="" class="main-image wow scaleIn" data-wow-delay=".5s" data-wow-duration="1.5s">
+                                    <img src="assets/images/testimonials/01.webp" width="373" alt="" class="floating-img wow scaleIn" data-wow-delay=".5s" data-wow-duration="1.5s">
+                                </div>
+                            </div>
+                            <div class="col-xl-7 col-lg-6">
+                                <div class="slider-inner">
+                                    <div class="swiper testimonialSlider">
+                                        <div class="swiper-wrapper">
+                                            <div class="swiper-slide">
+                                                <div class="review-wrapper">
+                                                    <ul class="star-rating">
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star-sharp-half-stroke"></i></li>
+                                                    </ul>
+                                                    <p class="desc">
+                                                        Choosing Bokinn was one of the best decisions we've ever made. They
+                                                        have proven to be a reliable and innovative partner, always ready to
+                                                        tackle new challenges with and expertise.Their commitment to and
+                                                        delivering tailored.
+                                                    </p>
+                                                    <div class="author-area">
+                                                        <h6 class="title">Sarah Martinez</h6>
+                                                        <p class="designation">CEO of Apex Solutions</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="review-wrapper">
+                                                    <ul class="star-rating">
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star-sharp-half-stroke"></i></li>
+                                                    </ul>
+                                                    <p class="desc">
+                                                        Choosing Bokinn was one of the best decisions we've ever made. They
+                                                        have proven to be a reliable and innovative partner, always ready to
+                                                        tackle new challenges with and expertise.Their commitment to and
+                                                        delivering tailored.
+                                                    </p>
+                                                    <div class="author-area">
+                                                        <h6 class="title">Xavi Alonso</h6>
+                                                        <p class="designation">CEO of Apex Solutions</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="review-wrapper">
+                                                    <ul class="star-rating">
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star-sharp-half-stroke"></i></li>
+                                                    </ul>
+                                                    <p class="desc">
+                                                        Choosing Bokinn was one of the best decisions we've ever made. They
+                                                        have proven to be a reliable and innovative partner, always ready to
+                                                        tackle new challenges with and expertise.Their commitment to and
+                                                        delivering tailored.
+                                                    </p>
+                                                    <div class="author-area">
+                                                        <h6 class="title">Jamal Musiala</h6>
+                                                        <p class="designation">Founder of Apex Solutions</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="review-wrapper">
+                                                    <ul class="star-rating">
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star-sharp-half-stroke"></i></li>
+                                                    </ul>
+                                                    <p class="desc">
+                                                        Choosing Bokinn was one of the best decisions we've ever made. They
+                                                        have proven to be a reliable and innovative partner, always ready to
+                                                        tackle new challenges with and expertise.Their commitment to and
+                                                        delivering tailored.
+                                                    </p>
+                                                    <div class="author-area">
+                                                        <h6 class="title">Xavi Alonso</h6>
+                                                        <p class="designation">CEO of Apex Solutions</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="swiper-slide">
+                                                <div class="review-wrapper">
+                                                    <ul class="star-rating">
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star"></i></li>
+                                                        <li><i class="rt-icon-star-sharp-half-stroke"></i></li>
+                                                    </ul>
+                                                    <p class="desc">
+                                                        Choosing Bokinn was one of the best decisions we've ever made. They
+                                                        have proven to be a reliable and innovative partner, always ready to
+                                                        tackle new challenges with and expertise.Their commitment to and
+                                                        delivering tailored.
+                                                    </p>
+                                                    <div class="author-area">
+                                                        <h6 class="title">Jamal Musiala</h6>
+                                                        <p class="designation">Founder of Apex Solutions</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="swiper-pagination-4"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-shape-area">
+                    <img src="assets/images/category/shape/shape-01.svg" alt="">
+                </div>
+            </section>
+            <!-- Testimonials Area End -->
+
+            <!-- Blog Area Start -->
+            <section class="rts-blog-area rts-section-gapTop">
+                <div class="container">
+                    <div class="section-inner">
+                        <div class="row align-items-center">
+                            <div class="col-xl-4">
+                                <div class="left-side-content">
+                                    <div class="section-title-area">
+                                        <p class="sub-title wow fadeInUp" data-wow-delay=".1s" data-wow-duration=".8s">
+                                            Latest Blog</p>
+                                        <h2 class="section-title wow move-right">Our Latest <span>Blog</span></h2>
+                                    </div>
+                                    <p class="desc wow fadeIn" data-wow-delay=".3s" data-wow-duration="1s">Welcome to
+                                        Autovault where innovation drives every journey. Discover a range of designed to
+                                        elevate your driving experience.</p>
+                                    <a href="blog.html" class="text-btn wow fadeIn" data-wow-delay=".5s" data-wow-duration="1s">Read All Blog</a>
+                                </div>
+                            </div>
+                            <div class="col-xl-8">
+                                <div class="right-side-blog wow fadeInRight" data-wow-delay=".6s" data-wow-duration="1s">
+                                    <div class="row g-5">
+                                        <div class="col-lg-6">
+                                            <div class="blog-wrapper">
+                                                <div class="image-area">
+                                                    <a href="blog-details.html"><img src="assets/images/blog/01.webp" alt=""></a>
+                                                </div>
+                                                <div class="content">
+                                                    <p class="blog-meta">March 26, 2024</p>
+                                                    <h6><a href="blog-details.html">Review the Latest Car Models And Compare
+                                                            Them With Similar Car Vehicles</a></h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-6">
+                                            <div class="blog-wrapper">
+                                                <div class="image-area">
+                                                    <a href="blog-details.html"><img src="assets/images/blog/02.webp" alt=""></a>
+                                                </div>
+                                                <div class="content">
+                                                    <p class="blog-meta">March 26, 2024</p>
+                                                    <h6><a href="blog-details.html">Focus on the rapidly growing market for
+                                                            electric vehicles and green cars.</a></h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Blog Area End -->
+
+            <div class="rts-cta-area">
+                <div class="container">
+                    <div class="cta-inner">
+                        <h2 class="title">If you have any questions Please Call.</h2>
+                        <div class="contact">
+                            <a href="call-to:+16544521505">
+                                <img src="assets/images/cta/call.svg" alt="">
+                                +1-654-452-1505</a>
+                        </div>
+                        <img class="shape one" src="assets/images/cta/round.svg" alt="">
+                        <img class="shape two" src="assets/images/cta/line.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- rts footer area start -->
+    <div class="rts-footer-area footer-bg-1" id="rts-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-wrapper-style-between">
+                        <div class="single-wized">
+                            <h6 class="title">Corporate </h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="index.html#">History</a></li>
+                                    <li><a href="index.html#">Awards</a></li>
+                                    <li><a href="index.html#">Vehicle history </a></li>
+                                    <li><a href="index.html#">Networks</a></li>
+                                    <li><a href="index.html#">Affiliates</a></li>
+                                    <li><a href="index.html#">Car Buying Guide</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="single-wized">
+                            <h6 class="title">Contact & legal </h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="index.html#">Legal</a></li>
+                                    <li><a href="index.html#">Privacy policy</a></li>
+                                    <li><a href="index.html#">Cookies policy </a></li>
+                                    <li><a href="index.html#">Disclaimer</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="single-wized">
+                            <h6 class="title">Quick Links</h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Get In Touch</a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Car Reviews</a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Maintenance Tips </a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Contact Us</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="single-wized">
+                            <h6 class="title">Contact Us</h6>
+                            <div class="body">
+                                <p class="phone d-flex align-items-center">
+                                    <i class="rt-icon-phone-flip"></i>
+                                    <a href="call-to:12505550199">+12505550199</a>
+                                </p>
+                                <p class="email d-flex align-items-center">
+                                    <i class="rt-icon-envelope"></i>
+                                    <a href="mail-to:autovault@gmail.com">autovault@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="copyright-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="copyright-area-inner d-flex align-items-center justify-content-between">
+                            <p>Copyright ©
+                                <script>
+                                    document.write(
+                                        new Date().getFullYear()
+                                    )
+                                </script>
+                                All Rights Reserved by Autovalut 
+                            </p>
+                            <div class="social-area-transparent">
+                                <ul class="d-flex align-items-center">
+                                    <li><a href="index.html#"><img src="assets/images/icon/x-w.svg" alt=""></a></li>
+                                    <li><a href="index.html#"><img src="assets/images/icon/in-w.svg" alt=""></a></li>
+                                    <li><a href="index.html#"><img src="assets/images/icon/f-w.svg" alt=""></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- rts footer area end -->
+    <!-- header style two -->
+    <div id="side-bar" class="side-bar header-two">
+        <button class="close-icon-menu">X</button>
+        <!-- mobile menu area start -->
+        <div class="mobile-menu-main">
+            <nav class="nav-main mainmenu-nav mt--30">
+                <ul class="mainmenu metismenu" id="mobile-menu-active">
+                    <li class="has-droupdown">
+                        <a href="index.html#" class="main">Home</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="index.html">Dealer One</a></li>
+                            <li><a class="mobile-menu-link" href="index-two.html">Dealer Two</a></li>
+                            <li><a class="mobile-menu-link" href="index-three.html">Dealer Three</a></li>
+                            <li><a class="mobile-menu-link" href="index-four.html">Shop Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-five.html">Wash Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-six.html">Repair Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-seven.html">Dealer Slider</a></li>
+                            <li><a class="mobile-menu-link" href="index-eight.html">Dealer Video</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="about.html" class="main">About</a></li>
+                    <li class="has-droupdown">
+                        <a href="index.html#" class="main">Listing</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="portfolio.html">Car One</a></li>
+                            <li><a class="mobile-menu-link" href="https://html.themewant.com/autovault/portfolio-two.html">Car Two</a></li>
+                            <li><a class="mobile-menu-link" href="https://html.themewant.com/autovault/portfolio-three.html">Car Three</a></li>
+                            <li><a class="mobile-menu-link" href="portfolio-details.html">Car Single</a></li>
+                            <li><a class="mobile-menu-link" href="portfolio-details-2.html">Car Single Two</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-droupdown">
+                        <a href="index.html#" class="main">Pages</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a href="service.html">Service</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="sold-car.html">Sold Car</a></li>
+                            <li><a href="calculator.html">Calculator</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="blog-2.html">Blog Two</a></li>
+                            <li><a href="blog-details.html">Blog Single</a></li>
+                            <li><a href="team.html">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-droupdown">
+                        <a href="index.html#" class="main">Shop</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="shop.html">Shop</a></li>
+                            <li><a class="mobile-menu-link" href="shop-2.html">Shop Two</a></li>
+                            <li><a class="mobile-menu-link" href="shop-3.html">Shop Three</a></li>
+                            <li><a class="mobile-menu-link" href="shop-details.html">Shop Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="main">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="rts-social-style-one pl--20 mt--50">
+                <ul>
+                    <li>
+                        <a href="index.html#">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="index.html#">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- mobile menu area end -->
+    </div>
+    <!-- header style two End -->
+    <script src="assets/js/plugins/jquery.js"></script>
+    <script src="assets/js/plugins/jquery-ui.js"></script>
+    <script src="assets/js/vendor/waw.js"></script>
+    <script src="assets/js/plugins/counter-up.js"></script>
+    <script src="assets/js/plugins/contact-form.js"></script>
+    <script src="assets/js/plugins/swiper.js"></script>
+    <script src="assets/js/plugins/metismenu.js"></script>
+    <script src="assets/js/vendor/jarallax.js"></script>
+    <script src="assets/js/plugins/smooth-scroll.js"></script>
+    <script src="assets/js/plugins/magnifying-popup.js"></script>
+    <script src="assets/js/vendor/bootstrap.min.js"></script>
+    <script src="assets/js/vendor/waypoint.js"></script>
+    <!-- main js here -->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

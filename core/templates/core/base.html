@@ -1,419 +1,354 @@
+
+
+{% load static %}
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <!-- Use Django static tags for all static files -->
-    {% load static %}
-    
-    <!-- Font preloads with correct attributes -->
-    <link rel="preload" href="{% static 'media/2b3f1035ed87a788-s.p.woff2' %}" as="font" type="font/woff2" crossorigin="anonymous">
-    <link rel="preload" href="{% static 'media/7e6a2e30184bb114-s.p.woff2' %}" as="font" type="font/woff2" crossorigin="anonymous">
-    
-    <!-- Image preloads -->
-    <link rel="preload" as="image" href="{% static 'assets/images/logo/logo2@.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/slide/bg.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/slide/icon.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/slide/car.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/1.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/2.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/3.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/4.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/5.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/6.png' %}">
-    
-    <!-- CSS Files -->
-    <link rel="stylesheet" href="{% static 'css/f5b0c6554feaa61b.css' %}">
-    <link rel="stylesheet" href="{% static 'css/0f9f4fd29e0d7902.css' %}">
-    
-    <!-- JavaScript Files -->
-    <!-- <script src="{% static 'chunks/fd9d1056-fde9ac1f75f2f6fb.js' %}"></script>
-    <script src="{% static 'chunks/472-ffa6ab2f6c800c65.js' %}"></script>
-    <script src="{% static 'chunks/main-app-892c3dff08e9cd4c.js' %}"></script> -->
-    
-    <!-- Additional image preloads -->
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car1.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car11.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car12.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/img.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car2.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car3.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car4.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car5.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/car-list/car6.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c1.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c2.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c3.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c4.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c5.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/c6.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/partner/logo-partner.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/cart-service/1.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/cart-service/2.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/page/mast.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/page/car.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/testimonial/tes1.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/testimonial/avt.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/page/video.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/banner/c2.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/banner/c1.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/blog/wg1.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/avatar/avt-blog.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/blog/wg2.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/blog/wg3.jpg' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/logo/logo2.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/page/ft-left.png' %}">
-    <link rel="preload" as="image" href="{% static 'assets/images/page/ft-right.png' %}">
-    
-    <title>Motorx - Car Dealer, Rental &amp; Listing</title>
-    <meta name="description" content="Generated by create next app" />
-    <link rel="icon" href="{% static 'favicon.ico' %}" type="image/x-icon" sizes="16x16" />
-    <meta name="next-size-adjust" />
-    
-    <!-- Polyfill for older browsers -->
-    <script src="{% static 'chunks/polyfills-c67a75d1b6f99dc8.js' %}" nomodule=""></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/x-icon" href="/static/assets/images/logo/logo.jpg">
+    <title>AutoVault - Car Dealer
+        HTML Template</title>
+    <meta name="description" content="Your trusted source for expert healthcare services and car information. Providing personalized care, advanced treatments, and reliable car dealing to help you achieve better health.">
+    <link rel="stylesheet" href="/static/assets/css/plugins/plugins.css">
+    <link rel="stylesheet" href="/static/assets/css/plugins/magnifying-popup.css">
+    <link rel="stylesheet" href="/static/assets/css/vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="/static/assets/fonts/rt-icon.css">
+    <link rel="stylesheet" href="/static/assets/css/style.css">
 </head>
 
-<body class="body counter-scroll __variable_095407 __variable_a182b8">
-    <div id="wrapper">
-        <div id="page" class="clearfix">
-            <header id="header3" class="main-header header header-fixed ">
-                <div class="top-bar">
-                    <div class="themesflat-container">
-                        <div class="row">
-                            <div class="col-md-9">
-                                <ul class="list-infor-topbar">
-                                    <li><a href="#"><i class="icon-Group-11"></i>
-                                            <p>Hot Line: +1 800 123 456 789</p>
-                                        </a></li>
-                                    <li><a href="#"><i class="icon-Group3"></i>
-                                            <p>Mail Us: your_protect@mail.com</p>
-                                        </a></li>
-                                </ul>
-                            </div>
-                            <div class="col-md-3">
-                                <ul class="icon-topbar">
-                                    <li><a href="#"><i class="icon-6"></i></a></li>
-                                    <li><a href="#"><i class="icon-4"></i></a></li>
-                                    <li><a href="#"><i class="icon-5"></i></a></li>
-                                    <li><a href="#"><i class="icon-7"></i></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
+<body>
+    <div class="loader-wrapper">
+        <div class="loader">
+        </div>
+        <div class="loader-section section-left"></div>
+        <div class="loader-section section-right"></div>
+    </div>
+    <div class="search-input-area">
+        <div class="container">
+            <div class="search-input-inner">
+                <div class="input-div">
+                    <input class="search-input autocomplete" type="text" placeholder="Search by keyword or #">
+                    <button><i class="far fa-search"></i></button>
                 </div>
-                <div class="header-lower">
-                    <div class="themesflat-container">
-                        <div class="row">
-                            <div class="col-lg-12">
-                                <div class="header-style2 flex justify-space align-center">
-                                    <div class="logo-box flex">
-                                        <div class="logo">
-                                            <a href="/">
-                                                <img src="{% static 'assets/images/logo/logo2@.png' %}" alt="Logo" />
-                                            </a>
+            </div>
+        </div>
+        <div id="close" class="search-close-icon"><i class="far fa-times"></i></div>
+    </div>
+    <div id="anywhere-home">
+    </div>
+    <!-- progress area start -->
+    <div class="progress-wrap">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" style="transition: stroke-dashoffset 10ms linear 0s; stroke-dasharray: 307.919, 307.919; stroke-dashoffset: 307.919;">
+            </path>
+        </svg>
+    </div>
+    <!-- progress area end -->
+    <div class="rts-wrapper">
+        <div class="rts-wrapper-inner">
+            <!-- header area start -->
+            <!-- header area start -->
+            <header class="header-one header--sticky">
+                <div class="container-2">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="header-wrapper-1">
+                                <div class="logo-area-start">
+                                    <a href="/" class="logo">
+                                        <img src="/static/assets/images/logo/logo.jpg" height="20" style="width: 70px;" alt="logo_area">
+                                    </a>
+                                </div>
+                                <div class="header-right d-block">
+                                    <div class="top">
+                                        <div class="left d-flex align-items-center">
+                                            <div class="map-area">
+                                                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                                                    <g>
+                                                        <path d="m22.56 30a5.16 5.16 0 0 1 -2-.41 34.53 34.53 0 0 1 -18.16-18.17 5 5 0 0 1 1.06-5.51l3-3a3 3 0 0 1 4.24 0l3.53 3.53a3 3 0 0 1 0 4.24l-1.63 1.65a12.54 12.54 0 0 0 7.07 7.07l1.68-1.67a3 3 0 0 1 4.24 0l3.53 3.53a3 3 0 0 1 0 4.24l-3 3a5 5 0 0 1 -3.56 1.5zm-13.94-26a1 1 0 0 0 -.71.29l-3 3a3 3 0 0 0 -.64 3.31 32.47 32.47 0 0 0 17.1 17.16 3 3 0 0 0 3.31-.64l3-3a1 1 0 0 0 0-1.42l-3.54-3.53a1 1 0 0 0 -1.41 0l-2.12 2.12a1 1 0 0 1 -1 .24 14.42 14.42 0 0 1 -9.12-9.12 1 1 0 0 1 .24-1l2.12-2.12a1 1 0 0 0 .29-.71 1 1 0 0 0 -.29-.7l-3.52-3.59a1 1 0 0 0 -.71-.29z" />
+                                                    </g>
+                                                </svg>
+                                                <a href="call-to:12505550199">+12505550199</a>
+                                            </div>
+                                            <div class="map-area">
+                                                <svg viewBox="0 0 34 34" xmlns="http://www.w3.org/2000/svg">
+                                                    <g>
+                                                        <path d="m29 7h-24a2 2 0 0 0 -2 2v16a2 2 0 0 0 2 2h24a2 2 0 0 0 2-2v-16a2 2 0 0 0 -2-2zm-12 10.758-11.893-8.758h23.786zm-4.54-.86-7.46 7.668v-13.161zm1.626 1.2 1.728 1.273a1.988 1.988 0 0 0 2.372 0l1.729-1.271 6.717 6.9h-19.264zm7.454-1.2 7.46-5.493v13.163z" />
+                                                    </g>
+                                                </svg>
+                                                <a href="mail-to:Autovault@gmail.com">Autovault@gmail.com</a>
+                                            </div>
+                                            <div class="map-area">
+                                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <g clip-path="url(#clip0_1791_1046)">
+                                                        <path d="M8 4C7.47258 4 6.95701 4.1564 6.51848 4.44941C6.07995 4.74243 5.73815 5.15891 5.53632 5.64618C5.33449 6.13345 5.28168 6.66963 5.38457 7.18691C5.48747 7.70419 5.74144 8.17935 6.11438 8.55229C6.48732 8.92523 6.96248 9.1792 7.47976 9.28209C7.99704 9.38499 8.53322 9.33218 9.02049 9.13035C9.50776 8.92851 9.92424 8.58672 10.2173 8.14819C10.5103 7.70966 10.6667 7.19408 10.6667 6.66667C10.6667 5.95942 10.3857 5.28115 9.88562 4.78105C9.38552 4.28095 8.70724 4 8 4ZM8 8C7.73629 8 7.47851 7.9218 7.25924 7.77529C7.03997 7.62878 6.86908 7.42055 6.76816 7.17691C6.66724 6.93328 6.64084 6.66519 6.69229 6.40655C6.74373 6.14791 6.87072 5.91033 7.05719 5.72386C7.24366 5.53739 7.48124 5.4104 7.73988 5.35895C7.99852 5.30751 8.26661 5.33391 8.51025 5.43483C8.75388 5.53574 8.96212 5.70664 9.10863 5.92591C9.25514 6.14517 9.33333 6.40296 9.33333 6.66667C9.33333 7.02029 9.19286 7.35943 8.94281 7.60948C8.69276 7.85952 8.35362 8 8 8Z" fill="white" />
+                                                        <path d="M8 15.9999C7.43863 16.0027 6.88474 15.8711 6.38471 15.6159C5.88468 15.3607 5.45306 14.9895 5.126 14.5332C2.58533 11.0285 1.29667 8.39387 1.29667 6.70187C1.29667 4.92403 2.00291 3.21901 3.26003 1.9619C4.51715 0.704777 6.22217 -0.00146484 8 -0.00146484C9.77784 -0.00146484 11.4829 0.704777 12.74 1.9619C13.9971 3.21901 14.7033 4.92403 14.7033 6.70187C14.7033 8.39387 13.4147 11.0285 10.874 14.5332C10.5469 14.9895 10.1153 15.3607 9.61529 15.6159C9.11526 15.8711 8.56137 16.0027 8 15.9999ZM8 1.45387C6.60828 1.45546 5.27401 2.00902 4.28992 2.99312C3.30582 3.97721 2.75226 5.31148 2.75067 6.7032C2.75067 8.0432 4.01267 10.5212 6.30333 13.6805C6.4978 13.9484 6.75291 14.1664 7.04781 14.3167C7.34271 14.467 7.669 14.5454 8 14.5454C8.331 14.5454 8.6573 14.467 8.95219 14.3167C9.24709 14.1664 9.5022 13.9484 9.69667 13.6805C11.9873 10.5212 13.2493 8.0432 13.2493 6.7032C13.2477 5.31148 12.6942 3.97721 11.7101 2.99312C10.726 2.00902 9.39172 1.45546 8 1.45387Z" fill="white" />
+                                                    </g>
+                                                    <defs>
+                                                        <clipPath id="clip0_1791_1046">
+                                                            <rect width="16" height="16" fill="white" />
+                                                        </clipPath>
+                                                    </defs>
+                                                </svg>
+                                                <a href="/">280 Augusta Avenue, M5T 2L9 Toronto, Canada</a>
+                                            </div>
                                         </div>
-                                    </div>
-                                    <div class="nav-outer flex align-center">
-                                        <nav class="main-menu show navbar-expand-md">
-                                            <div class="navbar-collapse collapse clearfix" id="navbarSupportedContent">
-                                                <ul class="navigation clearfix">
-                                                    <li> <a href="#">Home</a></li>
-                                                    <!-- <li class="dropdown2 current">
-                                                        <a href="#">Home</a>
-                                                        <ul>
-                                                            <li class="current"><a href="/">Home Page 01</a></li>
-                                                            <li><a href="#">Home Page 02</a></li>
-                                                            <li><a href="#">Home Page 03</a></li>
-                                                            <li><a href="#">Home Page 04</a></li>
-                                                            <li><a href="#">Home Page 05</a></li>
-                                                            <li><a href="#">Home Page 06</a></li>
-                                                        </ul>
-                                                    </li> -->
-                                                    <li><a href="/cars/">Cars</a></li>
-                                                    <!-- <li class="dropdown2">
-                                                        <a href="/cars/">Cars</a>
-                                                        <ul>
-                                                            <li><a href="#">Car Listings</a></li>
-                                                            <li><a href="#">Listings Details</a></li>
-                                                        </ul>
-                                                    </li> -->
-                                                    <!-- <li class="dropdown2">
-                                                        <a href="#">Page</a>
-                                                        <ul>
-                                                            <li><a href="#">Dashboard</a></li>
-                                                            <li><a href="#">My Inventory</a></li>
-                                                            <li><a href="#">Add car</a></li>
-                                                            <li><a href="#">Seller Profile</a></li>
-                                                            <li><a href="#">Dealer Detail</a></li>
-                                                            <li><a href="#">404</a></li>
-                                                        </ul>
-                                                    </li>
-                                                    <li class="dropdown2">
-                                                        <a href="#">News</a>
-                                                        <ul>
-                                                            <li><a href="#">Blog List</a></li>
-                                                            <li><a href="#">Blog Detail</a></li>
-                                                        </ul>
-                                                    </li> -->
-                                                    <li><a href="#">Contact us</a></li>
+                                        <div class="right">
+                                            <div class="social-area-transparent">
+                                                <ul class="d-flex align-items-center">
+                                                    <li><a href="/"><img src="/static/assets/images/icon/x.svg" alt=""></a></li>
+                                                    <li><a href="/"><img src="/static/assets/images/icon/in.svg" alt=""></a></li>
+                                                    <li><a href="/"><img src="/static/assets/images/icon/f.svg" alt=""></a></li>
                                                 </ul>
                                             </div>
-                                        </nav>
+                                        </div>
                                     </div>
-                                    <div class="header-account flex align-center">
-                                        <div class="register ml--18">
-                                            <div class="flex align-center">
-                                                <a data-bs-toggle="modal" role="button">Register</a>
-                                                <a data-bs-toggle="modal" role="button">Login</a>
+                                    <div class="bottom d-flex align-items-center justify-content-between">
+                                        <div class="nav-area">
+                                            <ul class="">
+                                                
+
+                                                <li class="main-nav">
+                                                    <a class="main-menu" href="/">Home</a>
+                                                </li>
+                                                
+                                                <li class="main-nav">
+                                                    <a class="main-menu" href="/about/">About Us</a>
+                                                </li>
+
+                                                 <li class="main-nav">
+                                                    <a class="main-menu" href="/cars/">Cars</a>
+                                                </li>
+                                               
+                                                <li class="main-nav"><a class="main-menu" href="/contact-us/">Contact</a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="bottom-right">
+                                            <div class="button-area">
+                                                <a href="account.html" class="rts-btn btn-border radius-big icon">
+                                                    Sign In
+                                                    <svg width="14" height="14" viewBox="0 0 11 11" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M8.61999 10.96H5.49999C5.28445 10.96 5.10999 10.7856 5.10999 10.57C5.10999 10.3545 5.28445 10.18 5.49999 10.18H8.61999C9.26518 10.18 9.78999 9.65523 9.78999 9.01004V1.99004C9.78999 1.34485 9.26518 0.820039 8.61999 0.820039H5.49999C5.28445 0.820039 5.10999 0.645579 5.10999 0.430039C5.10999 0.214499 5.28445 0.0400391 5.49999 0.0400391H8.61999C9.69522 0.0400391 10.57 0.914809 10.57 1.99004V9.01004C10.57 10.0853 9.69522 10.96 8.61999 10.96ZM7.33572 5.22431L5.38572 3.27431C5.23336 3.12195 4.98662 3.12195 4.83426 3.27431C4.6819 3.42667 4.6819 3.67341 4.83426 3.82577L6.11853 5.11004H0.819993C0.604453 5.11004 0.429993 5.2845 0.429993 5.50004C0.429993 5.71558 0.604453 5.89004 0.819993 5.89004H6.11853L4.83426 7.17431C4.6819 7.32667 4.6819 7.57341 4.83426 7.72577C4.91044 7.80195 5.01015 7.84004 5.10999 7.84004C5.20983 7.84004 5.30954 7.80195 5.38572 7.72577L7.33572 5.77577C7.48808 5.62341 7.48808 5.37667 7.33572 5.22431Z" fill="#FF3600" />
+                                                    </svg>
+                                                </a>
+                                                <a href="/" class="rts-btn btn-primary radius-big icon">
+                                                    Add Car
+                                                    <svg width="19" height="14" viewBox="0 0 19 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                        <path d="M13.1528 6.00811L15.1813 5.18842C15.3309 5.10019 15.4978 5.04519 15.6706 5.02715C15.8434 5.00911 16.018 5.02844 16.1827 5.08385C16.3473 5.13926 16.4981 5.22943 16.6249 5.34826C16.7516 5.46709 16.8513 5.61179 16.9172 5.77255C16.9502 5.8559 17.0149 5.92278 17.0971 5.95859C17.1793 5.9944 17.2723 5.99621 17.3558 5.96363C17.4394 5.93106 17.5066 5.86674 17.5429 5.78474C17.5791 5.70274 17.5815 5.60972 17.5494 5.52601C17.3736 5.0788 17.0318 4.71681 16.5954 4.51566C16.159 4.31452 15.6617 4.28978 15.2075 4.44661L13.9709 1.86671C13.7783 1.50841 13.4892 1.21119 13.1364 1.00872C12.7836 0.806256 12.3811 0.706623 11.9746 0.72111H5.69838C5.29189 0.706618 4.88947 0.806252 4.5367 1.00872C4.18393 1.2112 3.89492 1.50842 3.70239 1.86671L2.46493 4.44766C2.18546 4.35271 1.88745 4.32546 1.5954 4.36816C1.30335 4.41085 1.02561 4.52228 0.785021 4.69326C0.544436 4.86424 0.347882 5.0899 0.211526 5.35167C0.0751708 5.61344 0.00291053 5.90384 0.00068986 6.19899C0.00224379 6.41916 -0.00051108 7.49933 0.000669637 7.74197V10.4673C0.000691269 10.6313 0.0634892 10.7891 0.176179 10.9083C0.288869 11.0275 0.442906 11.0991 0.606686 11.1083V12.2894C0.606965 12.5403 0.706713 12.7807 0.884052 12.9581C1.06139 13.1355 1.30184 13.2353 1.55266 13.2356H2.76668C3.01755 13.2353 3.25807 13.1356 3.43548 12.9582C3.61289 12.7808 3.71269 12.5403 3.71298 12.2894V11.1119H11.1124C11.2012 11.1101 11.2858 11.0735 11.3479 11.0101C11.41 10.9466 11.4448 10.8614 11.4448 10.7726C11.4448 10.6838 11.41 10.5985 11.3479 10.5351C11.2858 10.4717 11.2012 10.4351 11.1124 10.4333H5.53436C5.51034 10.2485 5.59193 10.0507 5.80241 10.0499H11.0104C11.0992 10.0481 11.1837 10.0116 11.2458 9.94815C11.308 9.88472 11.3428 9.79946 11.3428 9.71066C11.3428 9.62186 11.308 9.5366 11.2458 9.47317C11.1837 9.40974 11.0992 9.37319 11.0104 9.37137H5.80241C5.66848 9.37269 5.5363 9.40198 5.41435 9.45736C5.2924 9.51274 5.18337 9.59299 5.09424 9.69297C5.00511 9.79295 4.93786 9.91045 4.8968 10.0379C4.85573 10.1654 4.84176 10.3001 4.85577 10.4333C3.81305 10.4355 1.73428 10.4317 0.679253 10.4333V8.07632H2.76669C2.83334 8.07534 2.89825 8.05486 2.9534 8.01741C3.00855 7.97997 3.05153 7.9272 3.07704 7.86561C3.10255 7.80402 3.10947 7.73631 3.09694 7.67083C3.08442 7.60536 3.053 7.54499 3.00656 7.49716C2.49017 7.01359 1.85698 6.12142 1.05003 6.18392L0.681024 6.1839C0.684878 6.00118 0.730963 5.82183 0.81567 5.65989C0.900378 5.49794 1.02141 5.3578 1.1693 5.25042C1.31718 5.14304 1.48791 5.07134 1.66813 5.04092C1.84834 5.01051 2.03314 5.02221 2.20808 5.07511C3.0697 5.37141 4.8627 6.31875 5.78551 6.25667L11.8894 6.25664C12.3228 6.25738 12.752 6.17294 13.1528 6.00811ZM1.28528 11.1119H3.03442V12.2894C3.03435 12.3604 3.00612 12.4285 2.95592 12.4786C2.90573 12.5288 2.83767 12.557 2.7667 12.557H1.55267C1.48175 12.5569 1.41377 12.5287 1.36364 12.4785C1.31351 12.4284 1.28533 12.3604 1.28528 12.2894V11.1119ZM1.66864 7.11859L1.94763 7.39774H0.679263V6.86246C1.01671 6.8517 1.42423 6.84327 1.66864 7.11859ZM4.7756 5.37889L3.09538 4.70172L4.31438 2.15979C4.45333 1.91849 4.65589 1.72 4.89995 1.58596C5.14401 1.45192 5.4202 1.3875 5.69838 1.39971H11.9746C12.2529 1.38757 12.5291 1.45205 12.7733 1.5861C13.0174 1.72016 13.2201 1.91865 13.3592 2.15996L14.5773 4.70114L12.897 5.37974C12.5774 5.51116 12.235 5.57854 11.8894 5.57805H5.78552C5.43902 5.57912 5.09575 5.51143 4.7756 5.37889Z" fill="white" />
+                                                        <path d="M6.80079 7.39746C6.71201 7.39928 6.62748 7.43583 6.56533 7.49926C6.50319 7.56269 6.46838 7.64795 6.46838 7.73675C6.46838 7.82555 6.50319 7.91081 6.56533 7.97424C6.62748 8.03767 6.71201 8.07421 6.80079 8.07603H10.8723C10.9611 8.07421 11.0456 8.03767 11.1077 7.97424C11.1699 7.91081 11.2047 7.82555 11.2047 7.73675C11.2047 7.64795 11.1699 7.56269 11.1077 7.49926C11.0456 7.43583 10.9611 7.39928 10.8723 7.39746H6.80079Z" fill="white" />
+                                                        <path d="M17.0355 9.4717H15.8526V8.28899C15.8526 8.19901 15.8169 8.11271 15.7532 8.04908C15.6896 7.98545 15.6033 7.94971 15.5133 7.94971C15.4233 7.94971 15.337 7.98545 15.2734 8.04908C15.2098 8.11271 15.174 8.19901 15.174 8.28899V9.4717H13.9911C13.9012 9.4717 13.8149 9.50745 13.7512 9.57108C13.6876 9.63471 13.6519 9.72101 13.6519 9.81099C13.6519 9.90098 13.6876 9.98727 13.7512 10.0509C13.8149 10.1145 13.9012 10.1503 13.9911 10.1503H15.174V11.3332C15.174 11.4231 15.2098 11.5094 15.2734 11.5731C15.337 11.6367 15.4233 11.6724 15.5133 11.6724C15.6033 11.6724 15.6896 11.6367 15.7532 11.5731C15.8168 11.5094 15.8526 11.4231 15.8526 11.3332V10.1503H17.0355C17.1243 10.1486 17.2089 10.112 17.2712 10.0486C17.3334 9.98516 17.3682 9.89985 17.3682 9.811C17.3682 9.72214 17.3334 9.63683 17.2712 9.57339C17.2089 9.50994 17.1243 9.47344 17.0355 9.4717Z" fill="white" />
+                                                        <path d="M15.5133 6.32373C14.5889 6.32478 13.7027 6.69244 13.0491 7.34605C12.3954 7.99967 12.0277 8.88587 12.0266 9.81024C12.2182 14.4358 18.8091 14.4344 19 9.8102C18.9989 8.88583 18.6312 7.99965 17.9775 7.34604C17.3239 6.69243 16.4377 6.32478 15.5133 6.32373ZM15.5133 12.6183C14.7688 12.6175 14.0551 12.3213 13.5286 11.7949C13.0022 11.2685 12.7061 10.5547 12.7052 9.81024C12.8463 6.09026 18.1808 6.09128 18.3214 9.81026C18.3205 10.5547 18.0244 11.2685 17.498 11.7949C16.9715 12.3214 16.2578 12.6175 15.5133 12.6183Z" fill="white" />
+                                                    </svg>
+                                                </a>
+                                            </div>
+                                            <div class="menu-btn" id="menu-btn">
+                                                <svg width="55" height="55" viewBox="0 0 55 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <rect width="55" height="55" rx="15" fill="#FF3600" />
+                                                    <rect x="18" y="33" width="10" height="2" fill="#ffffff" />
+                                                    <rect x="18" y="26" width="20" height="2" fill="#ffffff" />
+                                                    <rect x="18" y="19" width="10" height="2" fill="#ffffff" />
+                                                </svg>
                                             </div>
                                         </div>
-                                        <div class="flat-bt-top sc-btn-top ml--20 ">
-                                            <a class="btn-icon-list" href="#">
-                                                <span>Listing Yours</span>
-                                                <i class="icon-add-button-1"></i>
-                                            </a>
-                                        </div>
                                     </div>
-                                    <div class="mobile-nav-toggler mobile-button"><span></span></div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
-                <div class="close-btn"><span class="icon flaticon-cancel-1"></span></div>
-                <div class="mobile-menu">
-                    <div class="menu-backdrop"></div>
-                    <nav class="menu-box">
-                        <div class="nav-logo">
-                            <a href="/">
-                                <img src="{% static 'assets/images/logo/logo2@.png' %}" alt="Logo Motorx" />
-                            </a>
-                        </div>
-                        <div class="bottom-canvas">
-                            <div class="menu-outer">
-                                <!-- Mobile menu navigation -->
-                            </div>
-                            <div class="help-bar-mobie login-box">
-                                <a data-bs-toggle="modal" role="button" class="fw-7 category">
-                                    <i class="icon-user"></i>Login
-                                </a>
-                            </div>
-                            <div class="help-bar-mobie search">
-                                <a class="fw-7 font-2" href="#">
-                                    <i class="icon-loupe-1"></i>Search
-                                </a>
-                            </div>
-                            <div class="help-bar-mobie compare">
-                                <a class="fw-7 font-2" href="#">
-                                    <i class="icon-shuffle-2-1"></i>Compare
-                                </a>
-                            </div>
-                            <div class="help-bar-mobie cart">
-                                <a class="fw-7 font-2" href="#">
-                                    <i class="icon-Vector"></i>Cart
-                                </a>
-                            </div>
-                        </div>
-                    </nav>
-                </div>
             </header>
+            <!-- header area end -->
 
-            <!-- Main Content Block -->
             {% block content %}
-            <!-- Content will be inserted here by child templates -->
-            {% endblock %}
+            {% endblock content %}
 
-            <footer id="footer" class="clearfix bg-footer2 pd-t81 re-hi">
-                <div class="themesflat-container">
-                    <div class="row footer-top">
-                        <div class="col-lg-6 col-md-12 col-12 pd-r80 ">
-                            <h2 class="title-footer-top">Do you Have <span class="red-title">something</span> to sell through us?</h2>
-                        </div>
-                        <div class="col-lg-6 col-md-12 col-12 t-al-right pt-20">
-                            <a class="btn-sell" href="#">Sell your car today</a>
-                        </div>
-                    </div>
-                    <div class="row footer-main">
-                        <div class="col-lg-3 col-md-6 col-12">
-                            <div class="widget widget-info">
-                                <img src="{% static 'assets/images/logo/logo2.png' %}" alt="Logo Footer" />
-                                <p>The world's first and largest digital market for crypto collectibles and non-fungible (NFTs). Buy</p>
-                                <ul>
-                                    <li><i class="icon-Vector1"></i>
-                                        <p>14 New South Head Rd, Triple 3148 London, UK</p>
-                                    </li>
-                                    <li><i class="icon-Group-1"></i>
-                                        <p>needhelp@company.com</p>
-                                    </li>
+    <!-- rts footer area start -->
+    <div class="rts-footer-area footer-bg-1" id="rts-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-wrapper-style-between">
+                        <div class="single-wized">
+                            <h6 class="title">Corporate </h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="/">History</a></li>
+                                    <li><a href="/">Awards</a></li>
+                                    <li><a href="/">Vehicle history </a></li>
+                                    <li><a href="/">Networks</a></li>
+                                    <li><a href="/">Affiliates</a></li>
+                                    <li><a href="/">Car Buying Guide</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="col-lg-3 col-md-6 col-12">
-                            <div class="widget widget-menu pl-60">
-                                <h3>Quick Links</h3>
-                                <ul class="box-menu">
-                                    <li><a href="#">Dealer Locator</a></li>
-                                    <li><a href="#">Service Locator</a></li>
-                                    <li><a href="#">Pre-owned</a></li>
-                                    <li><a href="#">Accessori Originali</a></li>
-                                    <li><a href="#">Spare Parts</a></li>
-                                    <li><a href="#">Services</a></li>
+                        <div class="single-wized">
+                            <h6 class="title">Contact & legal </h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="/">Legal</a></li>
+                                    <li><a href="/">Privacy policy</a></li>
+                                    <li><a href="/">Cookies policy </a></li>
+                                    <li><a href="/">Disclaimer</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="col-lg-3 col-md-6 col-12">
-                            <div class="widget widget-menu pl-30">
-                                <h3>Research</h3>
-                                <ul class="box-menu">
-                                    <li><a href="#">Build &amp; Price A Vehicle</a></li>
-                                    <li><a href="#">Compare Models</a></li>
-                                    <li><a href="#">Warranty</a></li>
-                                    <li><a href="#">Download a Brochure</a></li>
-                                    <li><a href="#">Sign-Up for Updates</a></li>
-                                    <li><a href="#">Mail Me a Brochure</a></li>
+                        <div class="single-wized">
+                            <h6 class="title">Quick Links</h6>
+                            <div class="body">
+                                <ul class="nav-bottom">
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Get In Touch</a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Car Reviews</a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Maintenance Tips </a></li>
+                                    <li><a href="https://html.themewant.com/autovault/service-details.html">Contact Us</a></li>
                                 </ul>
                             </div>
                         </div>
-                        <div class="col-lg-3 col-md-6 col-12">
-                            <div class="widget widget-menu widget-form">
-                                <h3>Newsletter</h3>
-                                <form class="email-footer-form form-submit" accept-charset="utf-8" action="#" method="post">
-                                    <div class="text-wrap clearfix">
-                                        <fieldset class="email-wrap style-text">
-                                            <input type="email" class="tb-my-input" placeholder="Enter Email Address" required="" name="email" />
-                                        </fieldset>
-                                        <button type="submit" class="btn-submit-email" name="submit">
-                                            <i class="icon-Group"></i>
-                                        </button>
-                                    </div>
-                                    <div class="tfad-listing-feature">
-                                        <div class="radio">
-                                            <input id="front" type="checkbox" name="check" value="check" />
-                                            <label for="front" class="text-white">I agree to all your terms and policies</label>
-                                        </div>
-                                    </div>
-                                </form>
+                        <div class="single-wized">
+                            <h6 class="title">Contact Us</h6>
+                            <div class="body">
+                                <p class="phone d-flex align-items-center">
+                                    <i class="rt-icon-phone-flip"></i>
+                                    <a href="call-to:12505550199">+12505550199</a>
+                                </p>
+                                <p class="email d-flex align-items-center">
+                                    <i class="rt-icon-envelope"></i>
+                                    <a href="mail-to:autovault@gmail.com">autovault@gmail.com</a>
+                                </p>
                             </div>
-                        </div>
-                    </div>
-                    <div class="row footer-bottom">
-                        <div class="col-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4">
-                            <p class="coppy-right">Made with ❤️ by <a href="#">Themesflat</a></p>
-                        </div>
-                        <div class="col-12 col-md-6 col-lg-6 col-xl-4 col-xxl-4">
-                            <ul class="social-icon">
-                                <li><a href="#"><i class="icon-6"></i></a></li>
-                                <li><a href="#"><i class="icon-4"></i></a></li>
-                                <li><a href="#"><i class="icon-5"></i></a></li>
-                                <li><a href="#"><i class="icon-7"></i></a></li>
-                            </ul>
-                        </div>
-                        <div class="col-md-12 col-lg-12 col-xl-4 col-xxl-4">
-                            <ul class="bottom-bar-menu">
-                                <li><a href="#">Privacy &amp; Policy</a></li>
-                                <li><a href="#">Licensing</a></li>
-                                <li><a href="#">Instruction</a></li>
-                            </ul>
                         </div>
                     </div>
                 </div>
-                <img src="{% static 'assets/images/page/ft-left.png' %}" alt="left" class="shape-left" />
-                <img src="{% static 'assets/images/page/ft-right.png' %}" alt="right" class="shape-right" />
-            </footer>
+            </div>
+        </div>
+        <div class="copyright-area">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-12">
+                        <div class="copyright-area-inner d-flex align-items-center justify-content-between">
+                            <p>Copyright ©
+                                <script>
+                                    document.write(
+                                        new Date().getFullYear()
+                                    )
+                                </script>
+                                All Rights Reserved by Autovalut 
+                            </p>
+                            <div class="social-area-transparent">
+                                <ul class="d-flex align-items-center">
+                                    <li><a href="/"><img src="/static/assets/images/icon/x-w.svg" alt=""></a></li>
+                                    <li><a href="/"><img src="/static/assets/images/icon/in-w.svg" alt=""></a></li>
+                                    <li><a href="/"><img src="/static/assets/images/icon/f-w.svg" alt=""></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
+    <!-- rts footer area end -->
+    <!-- header style two -->
+    <div id="side-bar" class="side-bar header-two">
+        <button class="close-icon-menu">X</button>
+        <!-- mobile menu area start -->
+        <div class="mobile-menu-main">
+            <nav class="nav-main mainmenu-nav mt--30">
+                <ul class="mainmenu metismenu" id="mobile-menu-active">
+                    <li class="has-droupdown">
+                        <a href="/" class="main">Home</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="/">Dealer One</a></li>
+                            <li><a class="mobile-menu-link" href="index-two.html">Dealer Two</a></li>
+                            <li><a class="mobile-menu-link" href="index-three.html">Dealer Three</a></li>
+                            <li><a class="mobile-menu-link" href="index-four.html">Shop Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-five.html">Wash Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-six.html">Repair Demo</a></li>
+                            <li><a class="mobile-menu-link" href="index-seven.html">Dealer Slider</a></li>
+                            <li><a class="mobile-menu-link" href="index-eight.html">Dealer Video</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="/about/" class="main">About</a></li>
+                    <li class="has-droupdown">
+                        <a href="/" class="main">Listing</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="portfolio.html">Car One</a></li>
+                            <li><a class="mobile-menu-link" href="https://html.themewant.com/autovault/portfolio-two.html">Car Two</a></li>
+                            <li><a class="mobile-menu-link" href="https://html.themewant.com/autovault/portfolio-three.html">Car Three</a></li>
+                            <li><a class="mobile-menu-link" href="portfolio-details.html">Car Single</a></li>
+                            <li><a class="mobile-menu-link" href="portfolio-details-2.html">Car Single Two</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-droupdown">
+                        <a href="/" class="main">Pages</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a href="service.html">Service</a></li>
+                            <li><a href="pricing.html">Pricing</a></li>
+                            <li><a href="faq.html">FAQ</a></li>
+                            <li><a href="sold-car.html">Sold Car</a></li>
+                            <li><a href="calculator.html">Calculator</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="blog-2.html">Blog Two</a></li>
+                            <li><a href="blog-details.html">Blog Single</a></li>
+                            <li><a href="team.html">Team</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-droupdown">
+                        <a href="/" class="main">Shop</a>
+                        <ul class="submenu mm-collapse">
+                            <li><a class="mobile-menu-link" href="shop.html">Shop</a></li>
+                            <li><a class="mobile-menu-link" href="shop-2.html">Shop Two</a></li>
+                            <li><a class="mobile-menu-link" href="shop-3.html">Shop Three</a></li>
+                            <li><a class="mobile-menu-link" href="shop-details.html">Shop Single</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contact.html" class="main">Contact</a></li>
+                </ul>
+            </nav>
 
-    <!-- Modal dialogs -->
-   
-
-    <!-- Main JavaScript Files (moved to bottom for better performance) -->
-    <script src="{% static 'chunks/webpack-e75514120ad7b96a.js' %}" crossorigin="" async=""></script>
-    <!-- <script src="{% static 'chunks/app/page-69f92d49ec945471.js' %}" crossorigin="" async=""></script> -->
-    <script src="{% static 'chunks/569-0c55467e4de6a726.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/738-2aaf8f41cf5798da.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/579-bb8cb1d8093acf38.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/767-20d780f8a718d7b5.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/27-9d9a91ebfcb24716.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/393-6feb1057db819e45.js' %}" crossorigin="" async=""></script>
-    <script src="{% static 'chunks/451-3dbc6fa08b545cd1.js' %}" crossorigin="" async=""></script>
-    <!-- <script src="{% static 'chunks/931-69f92d49ec945471.js' %}" crossorigin="" async=""></script> -->
-
-    <script>
-document.addEventListener('DOMContentLoaded', function() {
-    // Mobile menu elements
-    const mobileNavToggler = document.querySelector('.mobile-nav-toggler');
-    const closeBtn = document.querySelector('.close-btn');
-    const menuBackdrop = document.querySelector('.menu-backdrop');
-    const body = document.body;
-
-    // Check if elements exist
-    if (!mobileNavToggler || !closeBtn || !menuBackdrop) {
-        console.log('Mobile menu elements not found');
-        return;
-    }
-
-    // Function to open mobile menu
-    function openMobileMenu() {
-        body.classList.add('mobile-menu-visible');
-        console.log('Mobile menu opened');
-    }
-
-    // Function to close mobile menu
-    function closeMobileMenu() {
-        body.classList.remove('mobile-menu-visible');
-        console.log('Mobile menu closed');
-    }
-
-    // Function to toggle mobile menu
-    function toggleMobileMenu() {
-        if (body.classList.contains('mobile-menu-visible')) {
-            closeMobileMenu();
-        } else {
-            openMobileMenu();
-        }
-    }
-
-    // Add event listeners
-    mobileNavToggler.addEventListener('click', function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        openMobileMenu();
-    });
-
-    closeBtn.addEventListener('click', function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        closeMobileMenu();
-    });
-
-    menuBackdrop.addEventListener('click', function(e) {
-        e.preventDefault();
-        e.stopPropagation();
-        closeMobileMenu();
-    });
-
-    // Close menu when clicking on menu links (optional)
-    const mobileMenuLinks = document.querySelectorAll('.mobile-menu a');
-    mobileMenuLinks.forEach(link => {
-        link.addEventListener('click', closeMobileMenu);
-    });
-
-    // Close menu with Escape key
-    document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && body.classList.contains('mobile-menu-visible')) {
-            closeMobileMenu();
-        }
-    });
-
-    console.log('Mobile menu script loaded successfully');
-});
-</script>
-    
-    {% block extra_js %}
-    <!-- Additional JavaScript for child templates -->
-    {% endblock %}
+            <div class="rts-social-style-one pl--20 mt--50">
+                <ul>
+                    <li>
+                        <a href="/">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- mobile menu area end -->
+    </div>
+    <!-- header style two End -->
+    <script src="/static/assets/js/plugins/jquery.js"></script>
+    <script src="/static/assets/js/plugins/jquery-ui.js"></script>
+    <script src="/static/assets/js/vendor/waw.js"></script>
+    <script src="/static/assets/js/plugins/counter-up.js"></script>
+    <script src="/static/assets/js/plugins/contact-form.js"></script>
+    <script src="/static/assets/js/plugins/swiper.js"></script>
+    <script src="/static/assets/js/plugins/metismenu.js"></script>
+    <script src="/static/assets/js/vendor/jarallax.js"></script>
+    <script src="/static/assets/js/plugins/smooth-scroll.js"></script>
+    <script src="/static/assets/js/plugins/magnifying-popup.js"></script>
+    <script src="/static/assets/js/vendor/bootstrap.min.js"></script>
+    <script src="/static/assets/js/vendor/waypoint.js"></script>
+    <!-- main js here -->
+    <script src="/static/assets/js/main.js"></script>
 </body>
+
 </html>

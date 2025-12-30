@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inquiry Confirmation - AutoVault</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, #28a745, #20c997);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .email-header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .email-header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+        
+        .email-logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .email-content {
+            padding: 30px;
+        }
+        
+        .confirmation-icon {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .confirmation-icon div {
+            width: 80px;
+            height: 80px;
+            background: #28a745;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            color: white;
+        }
+        
+        .thank-you-message {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .thank-you-message h2 {
+            color: #28a745;
+            margin-bottom: 15px;
+        }
+        
+        .car-summary {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-left: 4px solid #28a745;
+        }
+        
+        .car-summary h3 {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        
+        .car-details {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .detail-box {
+            background: white;
+            padding: 12px;
+            border-radius: 6px;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .detail-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+        
+        .detail-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .car-price-tag {
+            background: #28a745;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .next-steps {
+            background: #e7f3ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .next-steps h3 {
+            color: #007bff;
+            margin-bottom: 15px;
+        }
+        
+        .step-list {
+            list-style: none;
+        }
+        
+        .step-list li {
+            margin-bottom: 15px;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .step-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #28a745;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        
+        .inquiry-details {
+            background: #fff8e1;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .inquiry-details h3 {
+            color: #856404;
+            margin-bottom: 15px;
+        }
+        
+        .detail-row {
+            display: flex;
+            margin-bottom: 10px;
+        }
+        
+        .detail-row strong {
+            min-width: 120px;
+            color: #333;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-align: center;
+            transition: background 0.3s ease;
+            margin-top: 10px;
+        }
+        
+        .cta-button:hover {
+            background: #e55a2b;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .contact-support {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+        }
+        
+        .contact-support h4 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .contact-info {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+        
+        @media (max-width: 600px) {
+            .email-content {
+                padding: 20px;
+            }
+            
+            .car-details {
+                grid-template-columns: 1fr;
+            }
+            
+            .detail-row {
+                flex-direction: column;
+            }
+            
+            .detail-row strong {
+                min-width: auto;
+                margin-bottom: 5px;
+            }
+            
+            .cta-button {
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <a href="{{ site_url }}" class="email-logo">🚗 AutoVault</a>
+            <h1>Inquiry Confirmation</h1>
+            <p>Thank you for your interest in our car listing</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="email-content">
+            <!-- Confirmation Icon -->
+            <div class="confirmation-icon">
+                <div>✓</div>
+            </div>
+            
+            <!-- Thank You Message -->
+            <div class="thank-you-message">
+                <h2>Thank You, {{ inquiry.name }}!</h2>
+                <p>Your inquiry has been successfully sent to the car dealer. Here's what happens next:</p>
+            </div>
+            
+            <!-- Car Summary -->
+            <div class="car-summary">
+                <h3>{{ car.year }} {{ car.make }} {{ car.model }}</h3>
+                
+                <div class="car-details">
+                    <div class="detail-box">
+                        <div class="detail-label">Price</div>
+                        <div class="detail-value">{{ car.price }}</div>
+                    </div>
+                    <div class="detail-box">
+                        <div class="detail-label">Year</div>
+                        <div class="detail-value">{{ car.year }}</div>
+                    </div>
+                    <div class="detail-box">
+                        <div class="detail-label">Make</div>
+                        <div class="detail-value">{{ car.make }}</div>
+                    </div>
+                    <div class="detail-box">
+                        <div class="detail-label">Model</div>
+                        <div class="detail-value">{{ car.model }}</div>
+                    </div>
+                </div>
+                
+                <div class="car-price-tag">{{ car.price }}</div>
+                
+                <a href="{{ car.car_url }}" class="cta-button" style="display: block; margin-top: 20px;">
+                    🔍 View Car Details Again
+                </a>
+            </div>
+            
+            <!-- What Happens Next -->
+            <div class="next-steps">
+                <h3>📋 What Happens Next?</h3>
+                <ul class="step-list">
+                    <li><strong>The dealer has received your inquiry</strong> and will review your message</li>
+                    <li><strong>Expect a response within 24 hours</strong> via email or phone</li>
+                    <li><strong>Schedule a test drive</strong> if you're interested in seeing the car</li>
+                    <li><strong>Negotiate the price</strong> directly with the dealer</li>
+                    <li><strong>Complete the purchase</strong> when you're ready</li>
+                </ul>
+            </div>
+            
+            <!-- Your Inquiry Details -->
+            <div class="inquiry-details">
+                <h3>📝 Your Inquiry Details</h3>
+                <div class="detail-row">
+                    <strong>Inquiry ID:</strong> 
+                    <span>INQ-{{ inquiry.id|stringformat:"06d" }}</span>
+                </div>
+                <div class="detail-row">
+                    <strong>Date & Time:</strong> 
+                    <span>{{ inquiry.created_at|date:"F d, Y \a\t h:i A" }}</span>
+                </div>
+                <div class="detail-row">
+                    <strong>Your Email:</strong> 
+                    <span>{{ inquiry.email }}</span>
+                </div>
+                <div class="detail-row">
+                    <strong>Your Phone:</strong> 
+                    <span>{{ inquiry.phone }}</span>
+                </div>
+                <div class="detail-row">
+                    <strong>Your Message:</strong> 
+                    <span>{{ inquiry.message|truncatewords:50 }}</span>
+                </div>
+            </div>
+            
+            <!-- Tips for Buyers -->
+            <div style="background: #f0f7ff; padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+                <h3 style="color: #007bff; margin-bottom: 15px;">💡 Tips for Car Buyers</h3>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;">
+                    <div style="background: white; padding: 15px; border-radius: 6px;">
+                        <strong>🔍 Inspect Carefully</strong>
+                        <p style="margin-top: 5px; font-size: 14px; color: #666;">Always inspect the car in person or request detailed photos</p>
+                    </div>
+                    <div style="background: white; padding: 15px; border-radius: 6px;">
+                        <strong>🚗 Test Drive</strong>
+                        <p style="margin-top: 5px; font-size: 14px; color: #666;">Schedule a test drive to check the car's performance</p>
+                    </div>
+                    <div style="background: white; padding: 15px; border-radius: 6px;">
+                        <strong>📄 Check History</strong>
+                        <p style="margin-top: 5px; font-size: 14px; color: #666;">Ask for vehicle history reports and maintenance records</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <div class="contact-support">
+                <h4>Need Help?</h4>
+                <div class="contact-info">
+                    <p>📧 Email: <a href="mailto:{{ contact_email }}" style="color: #ff6b35;">{{ contact_email }}</a></p>
+                    <p>📞 Phone: <a href="tel:{{ contact_phone }}" style="color: #ff6b35;">{{ contact_phone }}</a></p>
+                    <p>🌐 Website: <a href="{{ site_url }}" style="color: #ff6b35;">{{ site_url }}</a></p>
+                </div>
+            </div>
+            <p style="margin-top: 20px; color: #888; font-size: 12px;">
+                This is an automated message. Please do not reply to this email.<br>
+                © {{ now|date:"Y" }} {{ site_name }}. All rights reserved.
+            </p>
+        </div>
+    </div>
+</body>
+</html>

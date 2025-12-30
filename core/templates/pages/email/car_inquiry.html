@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Car Inquiry - AutoVault</title>
+    <style>
+        /* Reset styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8f9fa;
+        }
+        
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .email-header {
+            background: linear-gradient(135deg, #ff6b35, #ff8c42);
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        
+        .email-header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .email-header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+        
+        .email-logo {
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .email-content {
+            padding: 30px;
+        }
+        
+        .section {
+            margin-bottom: 30px;
+        }
+        
+        .section-title {
+            font-size: 20px;
+            color: #ff6b35;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+        
+        .car-card {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-left: 4px solid #ff6b35;
+        }
+        
+        .car-title {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+        
+        .car-details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+        
+        .detail-item {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .detail-label {
+            font-size: 12px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 5px;
+        }
+        
+        .detail-value {
+            font-size: 16px;
+            font-weight: 600;
+            color: #333;
+        }
+        
+        .car-price {
+            background: #ff6b35;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        
+        .inquiry-details {
+            background: #f0f7ff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        
+        .inquiry-item {
+            margin-bottom: 15px;
+        }
+        
+        .inquiry-label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        
+        .inquiry-value {
+            color: #555;
+            background: white;
+            padding: 10px;
+            border-radius: 4px;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .message-box {
+            background: white;
+            padding: 15px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
+            margin-top: 10px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #ff6b35;
+            color: white;
+            text-decoration: none;
+            padding: 12px 30px;
+            border-radius: 5px;
+            font-weight: 600;
+            text-align: center;
+            transition: background 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .cta-button:hover {
+            background: #e55a2b;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #666;
+            font-size: 14px;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .footer-links {
+            margin-top: 10px;
+        }
+        
+        .footer-links a {
+            color: #ff6b35;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+        
+        .contact-info {
+            margin-top: 15px;
+            color: #888;
+            font-size: 13px;
+        }
+        
+        /* Responsive */
+        @media (max-width: 600px) {
+            .email-content {
+                padding: 20px;
+            }
+            
+            .car-details-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .car-title {
+                font-size: 20px;
+            }
+            
+            .cta-button {
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="email-container">
+        <!-- Header -->
+        <div class="email-header">
+            <a href="{{ site_url }}" class="email-logo">🚗 AutoVault</a>
+            <h1>New Car Inquiry Received</h1>
+            <p>A potential buyer is interested in your car listing</p>
+        </div>
+        
+        <!-- Content -->
+        <div class="email-content">
+            <!-- Car Details -->
+            <div class="section">
+                <h2 class="section-title">Car Details</h2>
+                <div class="car-card">
+                    <h3 class="car-title">{{ car.year }} {{ car.make }} {{ car.model }}</h3>
+                    
+                    <div class="car-details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label">Price</span>
+                            <span class="detail-value">{{ car.price }}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Mileage</span>
+                            <span class="detail-value">{{ car.mileage }}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Fuel Type</span>
+                            <span class="detail-value">{{ car.fuel_type }}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Transmission</span>
+                            <span class="detail-value">{{ car.transmission }}</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Color</span>
+                            <span class="detail-value">{{ car.color }}</span>
+                        </div>
+                        {% if car.engine_size %}
+                        <div class="detail-item">
+                            <span class="detail-label">Engine</span>
+                            <span class="detail-value">{{ car.engine_size }}</span>
+                        </div>
+                        {% endif %}
+                        {% if car.horsepower %}
+                        <div class="detail-item">
+                            <span class="detail-label">Horsepower</span>
+                            <span class="detail-value">{{ car.horsepower }} HP</span>
+                        </div>
+                        {% endif %}
+                    </div>
+                    
+                    <div class="car-price">{{ car.price }}</div>
+                    
+                    <p style="margin-top: 15px; color: #666; font-style: italic;">
+                        {{ car.description }}
+                    </p>
+                    
+                    <a href="{{ car.car_url }}" class="cta-button">View Full Car Details</a>
+                </div>
+            </div>
+            
+            <!-- Buyer Details -->
+            <div class="section">
+                <h2 class="section-title">Buyer Information</h2>
+                <div class="inquiry-details">
+                    <div class="inquiry-item">
+                        <div class="inquiry-label">Full Name</div>
+                        <div class="inquiry-value">{{ inquiry.name }}</div>
+                    </div>
+                    
+                    <div class="inquiry-item">
+                        <div class="inquiry-label">Email Address</div>
+                        <div class="inquiry-value">{{ inquiry.email }}</div>
+                    </div>
+                    
+                    <div class="inquiry-item">
+                        <div class="inquiry-label">Phone Number</div>
+                        <div class="inquiry-value">{{ inquiry.phone }}</div>
+                    </div>
+                    
+                    <div class="inquiry-item">
+                        <div class="inquiry-label">Inquiry Date</div>
+                        <div class="inquiry-value">{{ inquiry.inquiry_date }}</div>
+                    </div>
+                    
+                    <div class="inquiry-item">
+                        <div class="inquiry-label">Message</div>
+                        <div class="message-box">
+                            {{ inquiry.message|linebreaks }}
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Action Buttons -->
+            <div class="section" style="text-align: center;">
+                <h2 class="section-title">Quick Actions</h2>
+                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                    <a href="mailto:{{ inquiry.email }}?subject=Re: Your inquiry about {{ car.year }} {{ car.make }} {{ car.model }}" 
+                       class="cta-button" style="background: #28a745;">
+                        ✉️ Reply via Email
+                    </a>
+                    <a href="tel:{{ inquiry.phone }}" 
+                       class="cta-button" style="background: #007bff;">
+                        📞 Call Buyer
+                    </a>
+                    <a href="{{ car.car_url }}" 
+                       class="cta-button" style="background: #6c757d;">
+                        🔍 View Car
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Important Notes -->
+            <div class="section" style="background: #fff8e1; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107;">
+                <h3 style="color: #856404; margin-bottom: 10px;">💡 Important Notes</h3>
+                <ul style="color: #856404; padding-left: 20px;">
+                    <li>This inquiry was sent through your AutoVault car listing</li>
+                    <li>The buyer has agreed to the privacy policy</li>
+                    <li>Please respond within 24 hours for best results</li>
+                    <li>Reply to this email directly to contact the buyer</li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>This email was sent from <strong>{{ site_name }}</strong></p>
+            <div class="footer-links">
+                <a href="{{ site_url }}">Visit Website</a>
+                <a href="{{ site_url }}/dashboard">Go to Dashboard</a>
+                <a href="{{ site_url }}/contact">Contact Support</a>
+            </div>
+            <div class="contact-info">
+                <p>{{ site_name }} | Car Sales Platform</p>
+                <p>Email: {{ DEFAULT_FROM_EMAIL }} | Phone: +1-654-452-1505</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

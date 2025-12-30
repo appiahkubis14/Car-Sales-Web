@@ -1,0 +1,466 @@
+{% extends "core/base.html" %}
+
+
+
+{% block content %}
+<!-- Breadcrumb area start -->
+            <!-- rts breadcrumb area start -->
+            <!-- <div class="rts-breadcrumb-area portfolio jarallax">
+                <div class="container">
+                    <div class="breadcrumb-area-wrapper">
+                        <h1 class="title">Cars</h1>
+                        <div class="nav-bread-crumb">
+                            <a href="/">Home</a>
+                            <a href="/cars/" class="current">Cars</a>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+            <!-- rts breadcrumb area end -->
+            <!-- Breadcrumb area end -->
+            <div class="rts-select-area inner">
+    <div class="container">
+        <div class="select-inner">
+            <div class="select-area-down wow fadeInUp" data-wow-delay=".8s" data-wow-duration="1s" id="filter-section">
+                <!-- Search Input -->
+                <div class="search-input">
+                    <input type="text" id="search-input" placeholder="Search cars..." value="{{ request.GET.search|default:'' }}">
+                    <button type="button" onclick="applyFilters()">
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M10.69 10.69L13 13M12.3333 6.68575C12.3333 9.826 9.796 12.3715 6.667 12.3715C3.53725 12.3715 1 9.826 1 6.6865C1 3.54475 3.53725 1 6.66625 1C9.796 1 12.3333 3.5455 12.3333 6.68575Z" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </button>
+                </div>
+                
+                <!-- Make Filter -->
+                <select name="make" class="mySelect" id="make-filter">
+                    <option value="">All Makes</option>
+                    {% for make in makes %}
+                    <option value="{{ make }}" {% if request.GET.make == make %}selected{% endif %}>{{ make }}</option>
+                    {% endfor %}
+                </select>
+                
+                <!-- Model Filter -->
+                <select name="model" class="my_select2" id="model-filter">
+                    <option value="">All Models</option>
+                    {% for model in models %}
+                    <option value="{{ model }}" {% if request.GET.model == model %}selected{% endif %}>{{ model }}</option>
+                    {% endfor %}
+                </select>
+                
+                <!-- Price Filter -->
+                <select name="price" class="my_select2" id="price-filter">
+                    <option value="">All Prices</option>
+                    <option value="under_10000" {% if request.GET.price == 'under_10000' %}selected{% endif %}>Under GHS 10,000</option>
+                    <option value="10000_20000" {% if request.GET.price == '10000_20000' %}selected{% endif %}>GHS 10,000 - GHS 20,000</option>
+                    <option value="20000_30000" {% if request.GET.price == '20000_30000' %}selected{% endif %}>GHS 20,000 - GHS 30,000</option>
+                    <option value="30000_40000" {% if request.GET.price == '30000_40000' %}selected{% endif %}>GHS 30,000 - GHS 40,000</option>
+                    <option value="over_40000" {% if request.GET.price == 'over_40000' %}selected{% endif %}>Over GHS 40,000</option>
+                </select>
+                
+                <!-- Clear Filters Button -->
+                <button type="button" class="rts-btn btn-border" onclick="clearFilters()" id="clear-filters-btn" {% if not request.GET %}style="display:none"{% endif %}>
+                    Clear Filters
+                </button>
+            </div>
+            
+            <!-- Active Filters Display -->
+            <div id="active-filters" class="active-filters" {% if not request.GET.make and not request.GET.model and not request.GET.price and not request.GET.search %}style="display:none"{% endif %}>
+                <strong>Active Filters:</strong>
+                {% if request.GET.search %}
+                <span class="filter-tag">Search: "{{ request.GET.search }}" <button onclick="removeFilter('search')">×</button></span>
+                {% endif %}
+                {% if request.GET.make %}
+                <span class="filter-tag">Make: {{ request.GET.make }} <button onclick="removeFilter('make')">×</button></span>
+                {% endif %}
+                {% if request.GET.model %}
+                <span class="filter-tag">Model: {{ request.GET.model }} <button onclick="removeFilter('model')">×</button></span>
+                {% endif %}
+                {% if request.GET.price %}
+                <span class="filter-tag">
+                    Price: 
+                    {% if request.GET.price == 'under_10000' %}Under GHS 10,000
+                    {% elif request.GET.price == '10000_20000' %}GHS 10,000 - GHS 20,000
+                    {% elif request.GET.price == '20000_30000' %}GHS 20,000 - GHS 30,000
+                    {% elif request.GET.price == '30000_40000' %}GHS 30,000 - GHS 40,000
+                    {% elif request.GET.price == 'over_40000' %}Over GHS 40,000
+                    {% endif %}
+                    <button onclick="removeFilter('price')">×</button>
+                </span>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+            <div class="rts-portfolio-area inner rts-section-gapNew">
+    <div class="container">
+        <div class="row g-5">
+            {% for car in cars %}
+            <div class="col-lg-4">
+                <div class="project-wrapper2">
+                    <div class="image-area">
+                        <a href="{% url 'car_detail' car.slug %}">
+                            {% with car.images.all|first as primary_image %}
+                                {% if primary_image %}
+                                    <img src="{{ primary_image.image.url }}" alt="{{ car.title }}" class="car-image">
+                                {% else %}
+                                    <img src="/static/assets/images/portfolio/05.webp" alt="{{ car.title }}" class="car-image">
+                                {% endif %}
+                            {% endwith %}
+                        </a>
+                        
+                        {% if car.tag %}
+                        <span class="tag">{{ car.get_tag_display }}</span>
+                        {% endif %}
+                        
+                        <a href="{% url 'add_to_wishlist' car.id %}" class="wishlist">
+                            <i class="fa-regular fa-heart"></i>
+                        </a>
+                        
+                        <a href="{% url 'car_detail' car.slug %}" class="gallery-image">
+                            <img src="/static/assets/images/icon/image.svg" alt="">
+                            {{ car.images.count }}
+                        </a>
+                    </div>
+                    
+                    <span class="price">GHS {{ car.price|floatformat:0 }}</span>
+                    
+                    <div class="content-area">
+                        <h6 class="title">
+                            <a href="{% url 'car_detail' car.slug %}">{{ car.year }} {{ car.make }} {{ car.model }}</a>
+                        </h6>
+                        
+                        <ul class="feature-area">
+                            <li>
+                                <img src="/static/assets/images/portfolio/feature-icon/01.svg" alt="">
+                                {{ car.mileage|floatformat:0 }} Miles
+                            </li>
+                            <li>
+                                <img src="/static/assets/images/portfolio/feature-icon/02.svg" alt="">
+                                {{ car.get_fuel_type_display }}
+                            </li>
+                            <li>
+                                <img src="/static/assets/images/portfolio/feature-icon/03.svg" alt="">
+                                {{ car.get_transmission_display }}
+                            </li>
+                        </ul>
+                        
+                        <div class="button-area">
+                            <p>GHS {{ car.monthly_price|default:car.price|floatformat:0 }}</p>
+                            <a href="{% url 'car_detail' car.slug %}" class="rts-btn btn-primary radius-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% empty %}
+            <div class="col-12 text-center">
+                <p>No cars found matching your criteria.</p>
+                <a href="{% url 'car_list' %}" class="rts-btn btn-primary radius-small">View All Cars</a>
+            </div>
+            {% endfor %}
+        </div>
+        
+        {% if cars.has_other_pages %}
+        <div class="text-center mt-5">
+            {% if cars.has_previous %}
+            <a href="?page={{ cars.previous_page_number }}{% if request.GET.make %}&make={{ request.GET.make }}{% endif %}{% if request.GET.model %}&model={{ request.GET.model }}{% endif %}{% if request.GET.price %}&price={{ request.GET.price }}{% endif %}" class="rts-btn btn-border">Previous</a>
+            {% endif %}
+            
+            <span class="mx-3">Page {{ cars.number }} of {{ cars.paginator.num_pages }}</span>
+            
+            {% if cars.has_next %}
+            <a href="?page={{ cars.next_page_number }}{% if request.GET.make %}&make={{ request.GET.make }}{% endif %}{% if request.GET.model %}&model={{ request.GET.model }}{% endif %}{% if request.GET.price %}&price={{ request.GET.price }}{% endif %}" class="rts-btn btn-border">Next</a>
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+</div>
+            <div class="rts-cta-area area-2">
+                <div class="container">
+                    <div class="cta-inner">
+                        <h2 class="title">If you have any questions Please Call.</h2>
+                        <div class="contact">
+                            <a href="call-to:+16544521505">
+                                <img src="/static/assets/images/cta/call.svg" alt="">
+                                +1-654-452-1505</a>
+                        </div>
+                        <img class="shape one" src="/static/assets/images/cta/round.svg" alt="">
+                        <img class="shape two" src="/static/assets/images/cta/line.svg" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+<style>
+    /* Search Input Styling */
+    .search-input {
+        position: relative;
+        display: flex;
+        min-width: 250px;
+    }
+    
+    .search-input input {
+        width: 100%;
+        padding: 12px 45px 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+    
+    .search-input button {
+        position: absolute;
+        right: 5px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: #ff6b35;
+        border: none;
+        color: white;
+        width: 34px;
+        height: 34px;
+        border-radius: 5px;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    /* Active Filters Styling */
+    .active-filters {
+        margin-top: 15px;
+        padding: 15px;
+        /* background: #f8f9fa; */
+        border-radius: 5px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .filter-tag {
+        /* background: #e9ecef; */
+        padding: 5px 12px;
+        border-radius: 20px;
+        font-size: 14px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+    
+    .filter-tag button {
+        background: none;
+        border: none;
+        color: #dc3545;
+        font-weight: bold;
+        cursor: pointer;
+        padding: 0;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+    }
+    
+    .filter-tag button:hover {
+        background: #dc3545;
+        color: white;
+    }
+    
+    /* Filter section layout */
+    .select-area-down {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        align-items: center;
+    }
+    
+    .mySelect, .my_select2 {
+        min-width: 180px;
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        /* background: white; */
+    }
+    
+    /* Loading spinner */
+    .spinner-border {
+        width: 3rem;
+        height: 3rem;
+    }
+    
+    /* Responsive adjustments */
+    @media (max-width: 1200px) {
+        .select-area-down {
+            justify-content: center;
+        }
+        
+        .mySelect, .my_select2, .search-input {
+            min-width: 160px;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .select-area-down {
+            flex-direction: column;
+            align-items: stretch;
+        }
+        
+        .mySelect, .my_select2, .search-input {
+            width: 100%;
+        }
+        
+        .active-filters {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    }
+</style>
+
+<script>
+// Apply filters function
+function applyFilters(page = 1) {
+    const search = document.getElementById('search-input').value;
+    const make = document.getElementById('make-filter').value;
+    const model = document.getElementById('model-filter').value;
+    const price = document.getElementById('price-filter').value;
+    
+    // Show loading
+    document.getElementById('loading').style.display = 'block';
+    document.getElementById('cars-container').style.opacity = '0.5';
+    
+    // Build query parameters
+    const params = new URLSearchParams();
+    if (search) params.append('search', search);
+    if (make) params.append('make', make);
+    if (model) params.append('model', model);
+    if (price) params.append('price', price);
+    if (page > 1) params.append('page', page);
+    
+    // Make AJAX request
+    fetch(`{% url 'car_list' %}?${params.toString()}`)
+        .then(response => response.text())
+        .then(html => {
+            // Create a temporary DOM element to parse the response
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = html;
+            
+            // Extract the cars container content
+            const newCarsContainer = tempDiv.querySelector('#cars-container');
+            if (newCarsContainer) {
+                document.getElementById('cars-container').innerHTML = newCarsContainer.innerHTML;
+            }
+            
+            // Extract the active filters
+            const newActiveFilters = tempDiv.querySelector('#active-filters');
+            if (newActiveFilters) {
+                const currentActiveFilters = document.getElementById('active-filters');
+                currentActiveFilters.innerHTML = newActiveFilters.innerHTML;
+                currentActiveFilters.style.display = newActiveFilters.style.display;
+            }
+            
+            // Update clear filters button visibility
+            const hasFilters = search || make || model || price;
+            document.getElementById('clear-filters-btn').style.display = hasFilters ? 'inline-block' : 'none';
+            
+            // Update browser URL without reloading
+            const newUrl = `{% url 'car_list' %}?${params.toString()}`;
+            window.history.pushState({}, '', newUrl);
+            
+            // Hide loading
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('cars-container').style.opacity = '1';
+            
+            // Re-attach event listeners to pagination links
+            attachPaginationListeners();
+        })
+        .catch(error => {
+            console.error('Error:', error);
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('cars-container').style.opacity = '1';
+        });
+}
+
+// Clear all filters
+function clearFilters() {
+    document.getElementById('search-input').value = '';
+    document.getElementById('make-filter').value = '';
+    document.getElementById('model-filter').value = '';
+    document.getElementById('price-filter').value = '';
+    applyFilters();
+}
+
+// Remove specific filter
+function removeFilter(filterName) {
+    switch(filterName) {
+        case 'search':
+            document.getElementById('search-input').value = '';
+            break;
+        case 'make':
+            document.getElementById('make-filter').value = '';
+            break;
+        case 'model':
+            document.getElementById('model-filter').value = '';
+            break;
+        case 'price':
+            document.getElementById('price-filter').value = '';
+            break;
+    }
+    applyFilters();
+}
+
+// Attach event listeners to dropdowns for auto-filter
+document.addEventListener('DOMContentLoaded', function() {
+    // Auto-apply filters when dropdowns change
+    const filters = ['make-filter', 'model-filter', 'price-filter'];
+    filters.forEach(filterId => {
+        const element = document.getElementById(filterId);
+        if (element) {
+            element.addEventListener('change', function() {
+                applyFilters();
+            });
+        }
+    });
+    
+    // Search input with debounce
+    const searchInput = document.getElementById('search-input');
+    let searchTimeout;
+    searchInput.addEventListener('input', function() {
+        clearTimeout(searchTimeout);
+        searchTimeout = setTimeout(() => {
+            applyFilters();
+        }, 500);
+    });
+    
+    // Enter key in search
+    searchInput.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter') {
+            applyFilters();
+        }
+    });
+    
+    // Attach pagination listeners
+    attachPaginationListeners();
+});
+
+// Function to attach pagination link listeners
+function attachPaginationListeners() {
+    // Attach AJAX to pagination links
+    document.querySelectorAll('.pagination-container a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            e.preventDefault();
+            const url = new URL(this.href);
+            const page = url.searchParams.get('page');
+            applyFilters(page);
+        });
+    });
+}
+
+// Handle browser back/forward buttons
+window.addEventListener('popstate', function() {
+    applyFilters();
+});
+</script>
+{% endblock content %}

@@ -52,7 +52,21 @@ INSTALLED_APPS = [
 
 
 JAZZMIN_SETTINGS = {
-    
+     # Top menu configuration
+    "topmenu_links": [
+        # Link to homepage
+        {"name": "Home", "url": "/", "permissions": ["auth.view_user"], "new_window": False},
+        {"name": "Cars", "url": "/cars/", "permissions": ["auth.view_user"], "new_window": False},
+        # Direct model links
+        {"model": "auth.User"},
+        {"model": "auth.Group"},
+        {"model": "admin.LogEntry"},
+
+        # Link to a named Django URL (using reverse())
+        {"name": "Dashboard", "url_name": "dashboard", "permissions": ["dashboard.view_dashboard"]},
+        
+        
+    ],
     # Sidebar configuration
     "show_sidebar": True,
     "navigation_expanded": False,  # This makes sidebar collapsed by default
@@ -140,6 +154,7 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
+                'core.context_processors.categories_context',
             ],
         },
     },
@@ -222,7 +237,17 @@ STATICFILES_DIRS = [
 ]
 
 # Only needed in production
-STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")  
+STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles") 
+
+
+
+EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+EMAIL_HOST = 'smtp.gmail.com'
+EMAIL_PORT = 465
+EMAIL_USE_SSL = True  # ✅ Use SSL, not TLS
+EMAIL_HOST_USER = 'amplogisticscompanyltd@gmail.com'
+EMAIL_HOST_PASSWORD = 'cbfw ojxq ubjg nsbb'
+DEFAULT_FROM_EMAIL = 'amplogisticscompanyltd@gmail.com'
 
 
 # Default primary key field type
