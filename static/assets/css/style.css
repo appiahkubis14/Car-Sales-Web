@@ -23564,7 +23564,7 @@ li.has-dropdown:hover .submenu {
 .account-page-body .rts-contact-page-form-area.account .mian-wrapper-form .forgot-password {
   margin-top: 30px;
 }
-
+/* 
 .loader-wrapper {
   position: fixed;
   top: 0;
@@ -23590,7 +23590,7 @@ li.has-dropdown:hover .submenu {
   right: 0;
 }
 
-/* Loaded Styles */
+
 .loaded .loader-wrapper .loader-section.section-left {
   transition: all 0.7s 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
   opacity: 0;
@@ -23637,7 +23637,175 @@ li.has-dropdown:hover .submenu {
   height: 70px;
   z-index: 1001;
   transform: translate(-50%, -50%);
+}  */
+
+.loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
 }
+
+.loader-wrapper .loader-section {
+  position: fixed;
+  top: 0;
+  background: var(--color-white);
+  width: 50%;
+  height: 100%;
+  z-index: 1000;
+}
+
+.loader-wrapper .loader-section.section-left {
+  left: 0;
+}
+
+.loader-wrapper .loader-section.section-right {
+  right: 0;
+}
+
+/* Loaded transition styles - keep these exactly */
+.loaded .loader-wrapper .loader-section.section-left {
+  transition: all 0.7s 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  opacity: 0;
+}
+
+.loaded .loader-wrapper .loader-section.section-right {
+  transition: all 0.7s 0.3s cubic-bezier(0.645, 0.045, 0.355, 1);
+  opacity: 0;
+}
+
+.loaded .loader {
+  opacity: 0;
+  transition: all 0.3s ease-out;
+}
+
+.loaded .loader-wrapper {
+  visibility: hidden;
+  transform: translateY(-100%);
+  transition: all 0.3s 1s ease-out;
+}
+
+/* REPLACED: The spinner with 3 dot bubbles */
+.loader {
+  display: flex; /* Changed from block to flex */
+  position: relative;
+  top: 50%;
+  left: 50%;
+  width: 120px; /* Increased width to fit dots */
+  height: 30px; /* Reduced height for dots */
+  z-index: 1001;
+  transform: translate(-50%, -50%);
+  justify-content: center;
+  align-items: center;
+  gap: 16px; /* Space between dots */
+}
+
+/* Remove the old spinner pseudo-element */
+/* .loader:after {
+  content: "";
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  bottom: 14px;
+  border: 4px solid transparent;
+  border-top-color: var(--color-primary);
+  border-right-color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  border-radius: 100%;
+  -webkit-animation: spin 1.5s linear infinite;
+  animation: spin 1.5s linear infinite;
+} */
+
+/* Dot bubbles styling */
+.loader .dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--color-primary, #ec2b09);
+  animation: bubbleFloat 1.4s ease-in-out infinite both;
+  box-shadow: 
+    0 4px 10px rgba(0, 0, 0, 0.1),
+    0 0 0 4px rgba(255, 255, 255, 0.8),
+    inset 0 2px 3px rgba(255, 255, 255, 0.6);
+}
+
+/* Staggered animation delays for wave effect */
+.loader .dot:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.loader .dot:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loader .dot:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+/* Bubble floating animation */
+@keyframes bubbleFloat {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+    box-shadow: 
+      0 4px 10px rgba(0, 0, 0, 0.1),
+      0 0 0 4px rgba(255, 255, 255, 0.8),
+      inset 0 2px 3px rgba(255, 255, 255, 0.6);
+  }
+  50% {
+    transform: translateY(-15px) scale(1.1);
+    opacity: 1;
+    box-shadow: 
+      0 8px 20px rgba(var(--color-primary-rgb, 52, 152, 219), 0.3),
+      0 0 0 6px rgba(255, 255, 255, 0.9),
+      inset 0 3px 5px rgba(255, 255, 255, 0.8);
+  }
+}
+
+/* Alternative: Bounce animation (simpler) */
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: translateY(0) scale(0.9);
+    opacity: 0.7;
+  }
+  40% {
+    transform: translateY(-15px) scale(1.1);
+    opacity: 1;
+  }
+}
+
+/* Keep the spin animation if needed elsewhere */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Optional: Add gradient background to dots */
+/* .loader.gradient-dots .dot {
+  background: linear-gradient(135deg, 
+    var(--color-primary, #3498db), 
+    color-mix(in srgb, var(--color-primary, #3498db) 80%, white 20%));
+} */
+
+/* Optional: Different colors for each dot */
+/* .loader.colorful-dots .dot:nth-child(1) {
+  background-color: #3498db; 
+}
+
+.loader.colorful-dots .dot:nth-child(2) {
+  background-color: #e74c3c; 
+}
+
+.loader.colorful-dots .dot:nth-child(3) {
+  background-color: #2ecc71; 
+} */
 
 @-webkit-keyframes spin {
   0% {

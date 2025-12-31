@@ -261,11 +261,17 @@
 <body>
     <div class="email-container">
         <!-- Header -->
+         <!-- Header with Logo -->
         <div class="email-header">
-            <a href="{{ site_url }}" class="email-logo">🚗 AutoVault</a>
-            <h1>Inquiry Confirmation</h1>
+            <img src="{{ site_url }}/static/assets/images/logo/logo.jpg" alt="AutoVault Logo" class="company-logo">
+            <h1>✅ Inquiry Confirmation</h1>
             <p>Thank you for your interest in our car listing</p>
         </div>
+        
+        <!-- Car Image -->
+        <img src="{{ car.image_url|default:site_url|add:'/static/assets/images/portfolio/05.webp' }}" 
+             alt="{{ car.year }} {{ car.make }} {{ car.model }}" 
+             class="car-image">
         
         <!-- Content -->
         <div class="email-content">
@@ -369,6 +375,8 @@
         
         <!-- Footer -->
         <div class="footer">
+             <div class="footer">
+            <img src="{{ site_url }}/static/assets/images/logo/logo.jpg" alt="AutoVault Logo" style="width: 70px; height: auto; margin-bottom: 15px;">
             <div class="contact-support">
                 <h4>Need Help?</h4>
                 <div class="contact-info">

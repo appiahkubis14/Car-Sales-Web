@@ -31,8 +31,23 @@
         .email-header {
             background: linear-gradient(135deg, #ff6b35, #ff8c42);
             color: white;
-            padding: 30px 20px;
+            padding: 25px 20px;
             text-align: center;
+            position: relative;
+        }
+        
+        .header-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .company-logo {
+            display: block;
+            margin: 0 auto 15px;
+            width: 120px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
         }
         
         .email-header h1 {
@@ -45,12 +60,53 @@
             font-size: 16px;
         }
         
-        .email-logo {
+        .car-image-section {
+            background: linear-gradient(to bottom, #ff6b35, #ff8c42);
+            padding: 0;
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+        
+        .car-main-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.9;
+            transition: transform 0.5s ease;
+        }
+        
+        .car-image-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, rgba(255, 107, 53, 0.3), rgba(255, 140, 66, 0.3));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .car-title-overlay {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+            max-width: 90%;
+        }
+        
+        .car-title-overlay h2 {
+            color: #ff6b35;
             font-size: 24px;
+            margin-bottom: 5px;
+        }
+        
+        .car-title-overlay .price {
+            color: #28a745;
+            font-size: 28px;
             font-weight: bold;
-            margin-bottom: 15px;
-            color: white;
-            text-decoration: none;
         }
         
         .email-content {
@@ -67,6 +123,13 @@
             margin-bottom: 15px;
             padding-bottom: 10px;
             border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .section-title i {
+            font-size: 18px;
         }
         
         .car-card {
@@ -93,6 +156,10 @@
         .detail-item {
             display: flex;
             flex-direction: column;
+            background: white;
+            padding: 12px;
+            border-radius: 6px;
+            border: 1px solid #e0e0e0;
         }
         
         .detail-label {
@@ -101,6 +168,9 @@
             text-transform: uppercase;
             letter-spacing: 0.5px;
             margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
         }
         
         .detail-value {
@@ -109,14 +179,16 @@
             color: #333;
         }
         
-        .car-price {
+        .car-price-tag {
             background: #ff6b35;
             color: white;
-            padding: 10px 20px;
+            padding: 12px 25px;
             border-radius: 5px;
-            font-size: 24px;
+            font-size: 22px;
             font-weight: bold;
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
             margin-top: 10px;
         }
         
@@ -125,6 +197,7 @@
             border-radius: 8px;
             padding: 20px;
             margin-bottom: 25px;
+            border-left: 4px solid #007bff;
         }
         
         .inquiry-item {
@@ -135,12 +208,15 @@
             font-weight: 600;
             color: #333;
             margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
         }
         
         .inquiry-value {
             color: #555;
             background: white;
-            padding: 10px;
+            padding: 10px 15px;
             border-radius: 4px;
             border: 1px solid #e0e0e0;
         }
@@ -151,48 +227,105 @@
             border-radius: 6px;
             border: 1px solid #e0e0e0;
             margin-top: 10px;
+            font-style: italic;
+            color: #555;
         }
         
         .cta-button {
-            display: inline-block;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
             background: #ff6b35;
             color: white;
             text-decoration: none;
-            padding: 12px 30px;
+            padding: 12px 25px;
             border-radius: 5px;
             font-weight: 600;
             text-align: center;
-            transition: background 0.3s ease;
-            margin-top: 20px;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
         }
         
         .cta-button:hover {
             background: #e55a2b;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+        }
+        
+        .button-group {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 20px;
         }
         
         .footer {
             text-align: center;
-            padding: 20px;
-            background: #f8f9fa;
-            color: #666;
+            padding: 25px 20px;
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            color: white;
             font-size: 14px;
-            border-top: 1px solid #e0e0e0;
+        }
+        
+        .footer-logo {
+            width: 80px;
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 5px;
         }
         
         .footer-links {
-            margin-top: 10px;
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
         }
         
         .footer-links a {
             color: #ff6b35;
             text-decoration: none;
-            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            text-decoration: underline;
         }
         
         .contact-info {
-            margin-top: 15px;
-            color: #888;
+            margin-top: 20px;
+            color: #bdc3c7;
             font-size: 13px;
+            line-height: 1.8;
+        }
+        
+        .social-icons {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .social-icon {
+            width: 36px;
+            height: 36px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .social-icon:hover {
+            background: #ff6b35;
+            transform: translateY(-2px);
         }
         
         /* Responsive */
@@ -209,101 +342,198 @@
                 font-size: 20px;
             }
             
+            .car-title-overlay h2 {
+                font-size: 20px;
+            }
+            
+            .car-title-overlay .price {
+                font-size: 22px;
+            }
+            
+            .button-group {
+                flex-direction: column;
+            }
+            
             .cta-button {
-                display: block;
                 width: 100%;
+                justify-content: center;
+            }
+            
+            .footer-links {
+                flex-direction: column;
+                gap: 10px;
             }
         }
+        
+        /* Icon colors */
+        .icon-green { color: #28a745; }
+        .icon-blue { color: #007bff; }
+        .icon-orange { color: #ff6b35; }
+        .icon-purple { color: #6f42c1; }
+        .icon-red { color: #dc3545; }
+        .icon-yellow { color: #ffc107; }
     </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
 </head>
 <body>
     <div class="email-container">
-        <!-- Header -->
+        <!-- Header with Company Logo -->
         <div class="email-header">
-            <a href="{{ site_url }}" class="email-logo">🚗 AutoVault</a>
-            <h1>New Car Inquiry Received</h1>
-            <p>A potential buyer is interested in your car listing</p>
+            <div class="header-content">
+                <img src="{{ site_url }}/static/assets/images/logo/logo.jpg" alt="AutoVault Logo" class="company-logo">
+                <h1>New Car Inquiry Received</h1>
+                <p>A potential buyer is interested in your car listing</p>
+            </div>
+        </div>
+        
+        <!-- Car Image Section -->
+        <div class="car-image-section">
+            <img src="{{ car.image_url|default:site_url|add:'/static/assets/images/portfolio/05.webp' }}" alt="{{ car.year }} {{ car.make }} {{ car.model }}" class="car-main-image">
+            <div class="car-image-overlay">
+                <div class="car-title-overlay">
+                    <h2>{{ car.year }} {{ car.make }} {{ car.model }}</h2>
+                    <div class="price">{{ car.price }}</div>
+                </div>
+            </div>
         </div>
         
         <!-- Content -->
         <div class="email-content">
             <!-- Car Details -->
             <div class="section">
-                <h2 class="section-title">Car Details</h2>
+                <h2 class="section-title">
+                    <i class="fas fa-car icon-orange"></i>
+                    Car Details
+                </h2>
                 <div class="car-card">
-                    <h3 class="car-title">{{ car.year }} {{ car.make }} {{ car.model }}</h3>
-                    
                     <div class="car-details-grid">
                         <div class="detail-item">
-                            <span class="detail-label">Price</span>
+                            <span class="detail-label">
+                                <i class="fas fa-dollar-sign icon-green"></i>
+                                Price
+                            </span>
                             <span class="detail-value">{{ car.price }}</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Mileage</span>
+                            <span class="detail-label">
+                                <i class="fas fa-tachometer-alt icon-blue"></i>
+                                Mileage
+                            </span>
                             <span class="detail-value">{{ car.mileage }}</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Fuel Type</span>
+                            <span class="detail-label">
+                                <i class="fas fa-gas-pump icon-red"></i>
+                                Fuel Type
+                            </span>
                             <span class="detail-value">{{ car.fuel_type }}</span>
                         </div>
                         <div class="detail-item">
-                            <span class="detail-label">Transmission</span>
+                            <span class="detail-label">
+                                <i class="fas fa-cog icon-purple"></i>
+                                Transmission
+                            </span>
                             <span class="detail-value">{{ car.transmission }}</span>
                         </div>
+                        {% if car.color %}
                         <div class="detail-item">
-                            <span class="detail-label">Color</span>
+                            <span class="detail-label">
+                                <i class="fas fa-palette icon-orange"></i>
+                                Color
+                            </span>
                             <span class="detail-value">{{ car.color }}</span>
                         </div>
+                        {% endif %}
                         {% if car.engine_size %}
                         <div class="detail-item">
-                            <span class="detail-label">Engine</span>
+                            <span class="detail-label">
+                                <i class="fas fa-engine icon-yellow"></i>
+                                Engine
+                            </span>
                             <span class="detail-value">{{ car.engine_size }}</span>
                         </div>
                         {% endif %}
                         {% if car.horsepower %}
                         <div class="detail-item">
-                            <span class="detail-label">Horsepower</span>
+                            <span class="detail-label">
+                                <i class="fas fa-bolt icon-red"></i>
+                                Horsepower
+                            </span>
                             <span class="detail-value">{{ car.horsepower }} HP</span>
                         </div>
                         {% endif %}
                     </div>
                     
-                    <div class="car-price">{{ car.price }}</div>
+                    <div class="car-price-tag">
+                        <i class="fas fa-tag"></i>
+                        {{ car.price }}
+                    </div>
                     
-                    <p style="margin-top: 15px; color: #666; font-style: italic;">
-                        {{ car.description }}
-                    </p>
+                    {% if car.description %}
+                    <div style="margin-top: 20px; padding: 15px; background: white; border-radius: 6px; border-left: 3px solid #28a745;">
+                        <h4 style="color: #28a745; margin-bottom: 10px; display: flex; align-items: center; gap: 8px;">
+                            <i class="fas fa-file-alt"></i>
+                            Description
+                        </h4>
+                        <p style="color: #666; line-height: 1.6;">
+                            {{ car.description }}
+                        </p>
+                    </div>
+                    {% endif %}
                     
-                    <a href="{{ car.car_url }}" class="cta-button">View Full Car Details</a>
+                    <div class="button-group">
+                        <a href="{{ car.car_url }}" class="cta-button">
+                            <i class="fas fa-external-link-alt"></i>
+                            View Full Details
+                        </a>
+                    </div>
                 </div>
             </div>
             
             <!-- Buyer Details -->
             <div class="section">
-                <h2 class="section-title">Buyer Information</h2>
+                <h2 class="section-title">
+                    <i class="fas fa-user icon-blue"></i>
+                    Buyer Information
+                </h2>
                 <div class="inquiry-details">
                     <div class="inquiry-item">
-                        <div class="inquiry-label">Full Name</div>
+                        <div class="inquiry-label">
+                            <i class="fas fa-user-circle"></i>
+                            Full Name
+                        </div>
                         <div class="inquiry-value">{{ inquiry.name }}</div>
                     </div>
                     
                     <div class="inquiry-item">
-                        <div class="inquiry-label">Email Address</div>
+                        <div class="inquiry-label">
+                            <i class="fas fa-envelope"></i>
+                            Email Address
+                        </div>
                         <div class="inquiry-value">{{ inquiry.email }}</div>
                     </div>
                     
                     <div class="inquiry-item">
-                        <div class="inquiry-label">Phone Number</div>
+                        <div class="inquiry-label">
+                            <i class="fas fa-phone"></i>
+                            Phone Number
+                        </div>
                         <div class="inquiry-value">{{ inquiry.phone }}</div>
                     </div>
                     
                     <div class="inquiry-item">
-                        <div class="inquiry-label">Inquiry Date</div>
+                        <div class="inquiry-label">
+                            <i class="fas fa-calendar-alt"></i>
+                            Inquiry Date
+                        </div>
                         <div class="inquiry-value">{{ inquiry.inquiry_date }}</div>
                     </div>
                     
                     <div class="inquiry-item">
-                        <div class="inquiry-label">Message</div>
+                        <div class="inquiry-label">
+                            <i class="fas fa-comment-dots"></i>
+                            Message
+                        </div>
                         <div class="message-box">
                             {{ inquiry.message|linebreaks }}
                         </div>
@@ -312,47 +542,92 @@
             </div>
             
             <!-- Action Buttons -->
-            <div class="section" style="text-align: center;">
-                <h2 class="section-title">Quick Actions</h2>
-                <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+            <div class="section">
+                <h2 class="section-title">
+                    <i class="fas fa-bolt icon-orange"></i>
+                    Quick Actions
+                </h2>
+                <div class="button-group">
                     <a href="mailto:{{ inquiry.email }}?subject=Re: Your inquiry about {{ car.year }} {{ car.make }} {{ car.model }}" 
                        class="cta-button" style="background: #28a745;">
-                        ✉️ Reply via Email
+                        <i class="fas fa-envelope"></i>
+                        Reply via Email
                     </a>
                     <a href="tel:{{ inquiry.phone }}" 
                        class="cta-button" style="background: #007bff;">
-                        📞 Call Buyer
+                        <i class="fas fa-phone"></i>
+                        Call Buyer
                     </a>
                     <a href="{{ car.car_url }}" 
                        class="cta-button" style="background: #6c757d;">
-                        🔍 View Car
+                        <i class="fas fa-eye"></i>
+                        View Car
                     </a>
                 </div>
             </div>
             
             <!-- Important Notes -->
-            <div class="section" style="background: #fff8e1; padding: 15px; border-radius: 8px; border-left: 4px solid #ffc107;">
-                <h3 style="color: #856404; margin-bottom: 10px;">💡 Important Notes</h3>
-                <ul style="color: #856404; padding-left: 20px;">
-                    <li>This inquiry was sent through your AutoVault car listing</li>
-                    <li>The buyer has agreed to the privacy policy</li>
-                    <li>Please respond within 24 hours for best results</li>
-                    <li>Reply to this email directly to contact the buyer</li>
+            <div class="section" style="background: linear-gradient(135deg, #fff8e1, #ffeed1); padding: 20px; border-radius: 8px; border-left: 4px solid #ffc107;">
+                <h3 style="color: #856404; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                    <i class="fas fa-lightbulb" style="color: #ffc107;"></i>
+                    Important Notes
+                </h3>
+                <ul style="color: #856404; padding-left: 25px; list-style: none;">
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <i class="fas fa-check-circle" style="color: #28a745; position: absolute; left: 0;"></i>
+                        This inquiry was sent through your AutoVault car listing
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <i class="fas fa-check-circle" style="color: #28a745; position: absolute; left: 0;"></i>
+                        The buyer has agreed to the privacy policy
+                    </li>
+                    <li style="margin-bottom: 10px; padding-left: 25px; position: relative;">
+                        <i class="fas fa-check-circle" style="color: #28a745; position: absolute; left: 0;"></i>
+                        Please respond within 24 hours for best results
+                    </li>
+                    <li style="padding-left: 25px; position: relative;">
+                        <i class="fas fa-check-circle" style="color: #28a745; position: absolute; left: 0;"></i>
+                        Reply to this email directly to contact the buyer
+                    </li>
                 </ul>
             </div>
         </div>
         
         <!-- Footer -->
         <div class="footer">
+            <img src="{{ site_url }}/static/assets/images/logo/logo.jpg" alt="AutoVault Logo" class="footer-logo">
             <p>This email was sent from <strong>{{ site_name }}</strong></p>
+            
             <div class="footer-links">
                 <a href="{{ site_url }}">Visit Website</a>
-                <a href="{{ site_url }}/dashboard">Go to Dashboard</a>
+                <a href="{{ site_url }}/cars">Browse Cars</a>
+                <a href="{{ site_url }}/dashboard">Dealer Dashboard</a>
                 <a href="{{ site_url }}/contact">Contact Support</a>
             </div>
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+            
             <div class="contact-info">
-                <p>{{ site_name }} | Car Sales Platform</p>
-                <p>Email: {{ DEFAULT_FROM_EMAIL }} | Phone: +1-654-452-1505</p>
+                <p>{{ site_name }} | Professional Car Sales Platform</p>
+                <p><i class="fas fa-envelope"></i> {{ DEFAULT_FROM_EMAIL }} | <i class="fas fa-phone"></i> +1-654-452-1505</p>
+                <p style="margin-top: 15px; font-size: 12px; color: #95a5a6;">
+                    © {% now "Y" %} {{ site_name }}. All rights reserved.<br>
+                    <a href="{{ site_url }}/privacy" style="color: #ff6b35;">Privacy Policy</a> | 
+                    <a href="{{ site_url }}/terms" style="color: #ff6b35;">Terms of Service</a>
+                </p>
             </div>
         </div>
     </div>

@@ -272,6 +272,15 @@ def send_car_inquiry_email(inquiry, car, request):
         # Build car URL directly
         car_url = request.build_absolute_uri(f'/cars/{car.slug}/')
         
+         # Get car image URL
+        car_image_url = None
+        if car.images.exists():
+            first_image = car.images.first()
+            car_image_url = request.build_absolute_uri(first_image.image.url)
+        else:
+            # Fallback image
+            car_image_url = request.build_absolute_uri('/static/assets/images/portfolio/05.webp')
+        
         # Car details for email
         car_details = {
             'title': car.title,
@@ -287,8 +296,8 @@ def send_car_inquiry_email(inquiry, car, request):
             'horsepower': car.horsepower,
             'description': car.description[:200] + "..." if len(car.description) > 200 else car.description,
             'car_url': car_url,
+            'image_url': car_image_url,  # Add this line
         }
-        
         # Inquiry details
         inquiry_details = {
             'name': inquiry.name,
