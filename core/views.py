@@ -182,8 +182,8 @@ def car_detail(request, slug):
     
 #     return redirect('car_detail', slug=slug)
 
-# @login_required
-def add_to_wishlist(request, car_id):
+@login_required
+def add_to_wishlist(request, car_id=None):
     """Add car to wishlist"""
     car = get_object_or_404(Car, id=car_id, is_active=True)
     
